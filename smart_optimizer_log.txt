@@ -1,0 +1,68 @@
+[22:35:42] ======================================================================
+[22:35:42] SMART OPTIMIZER | Meta: +20% | Mercado base: -28.63%
+[22:35:42] ======================================================================
+[22:35:42] Partindo da v30
+[22:35:42] 
+======================================================================
+[22:35:42] ITER 1/12 — v30
+[22:35:42]   Rodando backtest v30...
+[22:35:55]   Concluido em 13s | rc=0
+[22:35:57] 
+  RESULTADO v30:
+[22:35:57]   Trades: 33 (0L/33S) | WR: 69.7%
+[22:35:57]   Profit: +1.12% = +11.17 USDT
+[22:35:57]   Long: +0.00 | Short: +11.17
+[22:35:57]   Stops: 10 (30.3%) | Trailing wins: 23
+[22:35:57]   Avg winner: 0.486 | PF: 1.944 | Sharpe: 6.44
+[22:35:57]   Drawdown: 0.57%
+[22:35:57]     AVAX/USDT:USDT: 11T | +5.20USDT | 64%W
+[22:35:57]     SOL/USDT:USDT: 7T | +3.05USDT | 86%W
+[22:35:57]     ADA/USDT:USDT: 2T | +2.31USDT | 100%W
+[22:35:57]     ETH/USDT:USDT: 13T | +0.62USDT | 62%W
+[22:35:57] 
+  *** NOVO MELHOR: v30 = +1.12% ***
+[22:35:57]   v31 criada | 2 ajustes:
+[22:35:57]     avg_winner=0.486: trailing mais agressivo
+[22:35:57]       trailing: offset 1.8%, lock 1.0%
+[22:35:57] 
+======================================================================
+[22:35:57] ITER 2/12 — v31
+[22:35:57]   Rodando backtest v31...
+[22:36:18]   Concluido em 21s | rc=0
+[22:36:20] 
+  RESULTADO v31:
+[22:36:20]   Trades: 33 (0L/33S) | WR: 66.7%
+[22:36:20]   Profit: +1.08% = +10.81 USDT
+[22:36:20]   Long: +0.00 | Short: +10.81
+[22:36:20]   Stops: 10 (30.3%) | Trailing wins: 23
+[22:36:20]   Avg winner: 0.470 | PF: 1.877 | Sharpe: 6.18
+[22:36:20]   Drawdown: 0.57%
+[22:36:20]     AVAX/USDT:USDT: 11T | +5.30USDT | 64%W
+[22:36:20]     ADA/USDT:USDT: 2T | +2.54USDT | 100%W
+[22:36:20]     SOL/USDT:USDT: 7T | +1.86USDT | 71%W
+[22:36:20]     ETH/USDT:USDT: 13T | +1.11USDT | 62%W
+[22:36:20]   v32 criada | 2 ajustes:
+[22:36:20]     avg_winner=0.47: trailing mais agressivo
+[22:36:20]       trailing: offset 1.8%, lock 1.0%
+[22:36:20] 
+======================================================================
+[22:36:20] ITER 3/12 — v32
+[22:36:20]   Rodando backtest v32...
+[22:36:40]   Concluido em 20s | rc=0
+[22:36:42] 
+  RESULTADO v32:
+[22:36:42]   Trades: 33 (0L/33S) | WR: 66.7%
+[22:36:42]   Profit: +1.08% = +10.81 USDT
+[22:36:42]   Long: +0.00 | Short: +10.81
+[22:36:42]   Stops: 10 (30.3%) | Trailing wins: 23
+[22:36:42]   Avg winner: 0.470 | PF: 1.877 | Sharpe: 6.18
+[22:36:42]   Drawdown: 0.57%
+[22:36:42]     AVAX/USDT:USDT: 11T | +5.30USDT | 64%W
+[22:36:42]     ADA/USDT:USDT: 2T | +2.54USDT | 100%W
+[22:36:42]     SOL/USDT:USDT: 7T | +1.86USDT | 71%W
+[22:36:42]     ETH/USDT:USDT: 13T | +1.11USDT | 62%W
+[22:36:42]   v33 criada | 5 ajustes:
+[22:36:42]     avg_winner=0.47: trailing mais agressivo
+[22:36:42]       trailing: offset 1.8%, lock 1.0%
+[22:36:42]     Estagnacao: mudanca radical
+[22:36:42]       Desbloqueou "DOT/USDT:USDT",

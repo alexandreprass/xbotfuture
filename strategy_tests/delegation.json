@@ -1,0 +1,71 @@
+{
+  "round": 2,
+  "agents": {
+    "1": {
+      "status": "completed",
+      "strategies": [
+        "HFTBrain_v31",
+        "HFTBrain_v32",
+        "HFTBrain_v33",
+        "HFTBrain_v34",
+        "HFTBrain_v35",
+        "HFTBrain_v36",
+        "HFTBrain_v37",
+        "HFTBrain_v38",
+        "HFTBrain_v39",
+        "HFTBrain_v40"
+      ],
+      "config": "C:/freqtrade-bot/config_hft_fast_live.json",
+      "timerange": "20251001-20260201",
+      "started_at": "2026-02-27T10:36:51.573569",
+      "results": {
+        "error": "2026-02-27 10:36:52,107 - freqtrade - INFO - freqtrade 2026.2-dev-bdf080155\n2026-02-27 10:36:52,503 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.\n2026-02-27 10:36:55,299 - freqtrade.configuration.load_config - INFO - Using config: C:/freqtrade-bot/config_hft_fast_live.json ...\n2026-02-27 10:36:55,315 - freqtrade.loggers - INFO - Enabling colorized output.\n2026-02-27 10:36:55,315 - freqtrade.loggers - INFO - Logfile configured\n2026-02-27 10:36:55,315 - freqtrade.loggers - INFO - Verbo"
+      },
+      "completed_at": "2026-02-27T10:36:55.779494"
+    },
+    "2": {
+      "status": "completed",
+      "strategies": [
+        "HFTBrain_v41",
+        "HFTBrain_v42",
+        "HFTBrain_v43",
+        "HFTBrain_v44",
+        "HFTBrain_v45",
+        "HFTBrain_v46",
+        "HFTBrain_v47",
+        "HFTBrain_v48",
+        "HFTBrain_v49",
+        "HFTBrain_v50"
+      ],
+      "config": "C:/freqtrade-bot/config_hft_fast_live.json",
+      "timerange": "20251001-20260201",
+      "started_at": "2026-02-27T10:35:18.018234",
+      "results": {
+        "error": "2026-02-27 10:35:18,771 - freqtrade - INFO - freqtrade 2026.2-dev-bdf080155\n2026-02-27 10:35:19,230 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.\n2026-02-27 10:35:22,487 - freqtrade.configuration.load_config - INFO - Using config: C:/freqtrade-bot/config_hft_fast_live.json ...\n2026-02-27 10:35:22,493 - freqtrade.loggers - INFO - Enabling colorized output.\n2026-02-27 10:35:22,493 - freqtrade.loggers - INFO - Logfile configured\n2026-02-27 10:35:22,493 - freqtrade.loggers - INFO - Verbo"
+      },
+      "completed_at": "2026-02-27T10:35:23.259670"
+    },
+    "3": {
+      "status": "completed",
+      "strategies": [
+        "HFTBrain_v51",
+        "HFTBrain_v52",
+        "HFTBrain_v53",
+        "HFTBrain_v54",
+        "HFTBrain_v55",
+        "HFTBrain_v56",
+        "HFTBrain_v57",
+        "HFTBrain_v58",
+        "HFTBrain_v59",
+        "HFTBrain_v60"
+      ],
+      "config": "C:/freqtrade-bot/config_hft_fast_live.json",
+      "timerange": "20251001-20260201",
+      "started_at": "2026-02-27T10:35:18.122999",
+      "results": {
+        "error": "2026-02-27 10:35:18,808 - freqtrade - INFO - freqtrade 2026.2-dev-bdf080155\n2026-02-27 10:35:19,280 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.\n2026-02-27 10:35:22,491 - freqtrade.configuration.load_config - INFO - Using config: C:/freqtrade-bot/config_hft_fast_live.json ...\n2026-02-27 10:35:22,495 - freqtrade.loggers - INFO - Enabling colorized output.\n2026-02-27 10:35:22,495 - freqtrade.loggers - INFO - Logfile configured\n2026-02-27 10:35:22,497 - freqtrade.loggers - INFO - Verbo"
+      },
+      "completed_at": "2026-02-27T10:35:23.129281"
+    }
+  }
+}

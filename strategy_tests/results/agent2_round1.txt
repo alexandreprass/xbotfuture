@@ -1,0 +1,44 @@
+==========================================================
+Agent 2 - Round 1 Backtest Results
+==========================================================
+Config:      config_hft_fast.json
+Timerange:   20251101-20251201 (30 days)
+Timeframe:   5m
+FreqAI:      LightGBMRegressor
+Max Trades:  20
+Market:      -20.85%
+==========================================================
+
+HFTBrain_v11 = -3.74% | 181 trades | WR: 5.5% | 0:02:00
+HFTBrain_v12 = -17.33% | 1664 trades | WR: 17.4% | 0:11:00
+HFTBrain_v13 = -4.61% | 366 trades | WR: 21.9% | 0:06:00
+HFTBrain_v14 = -4.25% | 342 trades | WR: 8.5% | 0:02:00
+HFTBrain_v15 = -10.92% | 564 trades | WR: 4.8% | 0:01:00
+HFTBrain_v16 = -11.69% | 1743 trades | WR: 28.7% | 0:11:00
+HFTBrain_v17 = -3.69% | 184 trades | WR: 2.2% | 0:01:00
+HFTBrain_v18 = -42.16% | 3312 trades | WR: 11.4% | 0:04:00
+HFTBrain_v19 = -1.87% | 155 trades | WR: 14.8% | 0:03:00
+HFTBrain_v20 = -12.59% | 1339 trades | WR: 16.4% | 0:05:00
+
+==========================================================
+Ranking (best to worst by total profit %):
+==========================================================
+1. HFTBrain_v19 = -1.87%  (155 trades, WR: 14.8%)
+2. HFTBrain_v17 = -3.69%  (184 trades, WR: 2.2%)
+3. HFTBrain_v11 = -3.74%  (181 trades, WR: 5.5%)
+4. HFTBrain_v14 = -4.25%  (342 trades, WR: 8.5%)
+5. HFTBrain_v13 = -4.61%  (366 trades, WR: 21.9%)
+6. HFTBrain_v15 = -10.92% (564 trades, WR: 4.8%)
+7. HFTBrain_v16 = -11.69% (1743 trades, WR: 28.7%)
+8. HFTBrain_v20 = -12.59% (1339 trades, WR: 16.4%)
+9. HFTBrain_v12 = -17.33% (1664 trades, WR: 17.4%)
+10. HFTBrain_v18 = -42.16% (3312 trades, WR: 11.4%)
+
+==========================================================
+Notes:
+- All strategies were unprofitable during this period
+- Market declined -20.85% during the test period
+- HFTBrain_v19 lost the least (-1.87%) with only 155 trades
+- HFTBrain_v18 was the worst performer (-42.16%) with highest trade count (3312)
+- HFTBrain_v16 had the best win rate (28.7%) but still lost -11.69%
+==========================================================

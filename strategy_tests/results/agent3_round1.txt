@@ -1,0 +1,43 @@
+=============================================================
+Agent 3 - Round 1 Results
+Backtest: 20251101-20251201 | Timeframe: 5m | Model: LightGBMRegressor
+Config: config_hft_fast.json | Trading Mode: Isolated Futures
+Starting Balance: 10000 USDT | Max Open Trades: 20
+Generated: 2026-02-27
+=============================================================
+
+HFTBrain_v21 = -11.68% | 1594 trades | WR: 24.8% | 0:14:00
+HFTBrain_v22 = -16.73% | 1241 trades | WR: 17.6% | 0:08:00
+HFTBrain_v23 = -7.20% | 501 trades | WR: 10.4% | 0:02:00
+HFTBrain_v24 = -13.19% | 1836 trades | WR: 21.7% | 0:08:00
+HFTBrain_v25 = -11.82% | 727 trades | WR: 4.3% | 0:01:00
+HFTBrain_v26 = -2.41% | 127 trades | WR: 3.9% | 0:02:00
+HFTBrain_v27 = -2.50% | 128 trades | WR: 0.8% | 0:00:00
+HFTBrain_v28 = -8.21% | 562 trades | WR: 10.3% | 0:02:00
+HFTBrain_v29 = -2.74% | 126 trades | WR: 5.6% | 0:01:00
+HFTBrain_v30 = -3.04% | 161 trades | WR: 1.2% | 0:00:00
+
+=============================================================
+RANKING (Best to Worst by Total Profit %)
+=============================================================
+1. HFTBrain_v26 = -2.41% | 127 trades | WR: 3.9% | Drawdown: 2.41%
+2. HFTBrain_v27 = -2.50% | 128 trades | WR: 0.8% | Drawdown: 2.50%
+3. HFTBrain_v29 = -2.74% | 126 trades | WR: 5.6% | Drawdown: 2.74%
+4. HFTBrain_v30 = -3.04% | 161 trades | WR: 1.2% | Drawdown: 3.04%
+5. HFTBrain_v23 = -7.20% | 501 trades | WR: 10.4% | Drawdown: 7.23%
+6. HFTBrain_v28 = -8.21% | 562 trades | WR: 10.3% | Drawdown: 8.25%
+7. HFTBrain_v21 = -11.68% | 1594 trades | WR: 24.8% | Drawdown: 11.84%
+8. HFTBrain_v25 = -11.82% | 727 trades | WR: 4.3% | Drawdown: 11.91%
+9. HFTBrain_v24 = -13.19% | 1836 trades | WR: 21.7% | Drawdown: 13.19%
+10. HFTBrain_v22 = -16.73% | 1241 trades | WR: 17.6% | Drawdown: 16.84%
+
+=============================================================
+NOTES
+=============================================================
+- All 10 strategies produced negative returns in this period.
+- Market change during period: -20.85%
+- Best performer: HFTBrain_v26 (-2.41%, lowest drawdown at 2.41%)
+- Worst performer: HFTBrain_v22 (-16.73%, highest drawdown at 16.84%)
+- HFTBrain_v21 had the highest win rate (24.8%) but also high losses due to volume (1594 trades).
+- HFTBrain_v24 had the most trades (1836) but poor overall performance.
+- Low-trade strategies (v26, v27, v29, v30) performed best by limiting exposure.

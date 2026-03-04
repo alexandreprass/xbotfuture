@@ -1,0 +1,32 @@
+Agent 1 - Round 1 Results
+Backtest: 20251101-20251201 | Timeframe: 5m | FreqAI Model: LightGBMRegressor
+Generated: 2026-02-27
+=============================================================================
+
+HFTBrain_v1  = -19.98% | 1520 trades | WR: 13.6% | 0:06:00
+HFTBrain_v2  = -48.90% | 4401 trades | WR: 11.4% | 0:03:00
+HFTBrain_v3  =  -3.61% |  357 trades | WR: 23.8% | 0:10:00
+HFTBrain_v4  = -16.07% | 2751 trades | WR: 32.1% | 0:14:00
+HFTBrain_v5  =  -2.61% |  178 trades | WR: 16.9% | 0:05:00
+HFTBrain_v6  =  -5.36% |  294 trades | WR: 13.3% | 0:03:00
+HFTBrain_v7  =  -8.18% | 1020 trades | WR: 19.3% | 0:08:00
+HFTBrain_v8  =  -6.30% |  450 trades | WR:  2.0% | 0:00:00
+HFTBrain_v9  =  -2.82% |  144 trades | WR:  4.9% | 0:01:00
+HFTBrain_v10 =  -8.79% |  802 trades | WR: 15.7% | 0:07:00
+
+=============================================================================
+RANKING (by total profit %):
+1. HFTBrain_v5  =  -2.61%  (best)
+2. HFTBrain_v9  =  -2.82%
+3. HFTBrain_v3  =  -3.61%
+4. HFTBrain_v6  =  -5.36%
+5. HFTBrain_v8  =  -6.30%
+6. HFTBrain_v7  =  -8.18%
+7. HFTBrain_v10 =  -8.79%
+8. HFTBrain_v4  = -16.07%
+9. HFTBrain_v1  = -19.98%
+10. HFTBrain_v2 = -48.90%  (worst)
+
+NOTE: All 10 strategies produced negative returns in this timerange.
+Best win rate: HFTBrain_v4 at 32.1%
+Least loss: HFTBrain_v5 at -2.61%

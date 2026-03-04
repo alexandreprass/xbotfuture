@@ -1,0 +1,206 @@
+[08:12:31] =================================================================
+[08:12:31] PIPELINE INTELIGENTE v2 | 59 pares | 6.5 meses | meta +20%/mes
+[08:12:31] =================================================================
+[08:12:31] Partindo da v40
+[08:12:31] 
+=================================================================
+[08:12:31] ITER 1/15 | v40
+[08:12:31] Backtest v40 (20250801-20260224)...
+[08:15:26] Concluido 175s | rc=1
+[08:15:26] STDERR:  obj = obj._drop_axis(labels, axis, level=level, errors=errors)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\generic.py", line 4891, in _drop_axis
+    new_mgr = self._mgr.reindex_indexer(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 699, in reindex_indexer
+    new_blocks = self._slice_take_blocks_ax0(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 862, in _slice_take_blocks_ax0
+    nb = blk.take_nd(taker, axis=0, new_mgr_locs=mgr_locs)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\blocks.py", line 1373, in take_nd
+    new_values = algos.take_nd(
+                 ^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\array_algos\take.py", line 117, in take_nd
+    return _take_nd_ndarray(arr, indexer, axis, fill_value, allow_fill)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\array_algos\take.py", line 157, in _take_nd_ndarray
+    out = np.empty(out_shape, dtype=dtype)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 7.67 MiB for an array with shape (72, 111757) and data type bool
+
+[08:15:26] Backtest falhou - gerando correcao basica
+[08:15:26]   DIAGNOSTICO v40:
+[08:15:26]     0.0 trades/dia | WR 0% | PF 0
+[08:15:26]     Stops: 100% | Lucro mensal: -1.0%
+[08:15:26]     Avg winner: 0.000 USDT | Shorts: 0 | Longs: 0
+[08:15:26]   v41 criada com 5 decisoes:
+[08:15:26]     VOLUME BAIXO: afrouxando filtros de entrada
+[08:15:26]       ADX 22->18
+[08:15:26]       rsi_fast 40->46
+[08:15:26]       vol_spike 2.0->1.6
+[08:15:26]       2 vermelhos -> 1 vermelho (mais entradas)
+[08:15:26] 
+=================================================================
+[08:15:26] ITER 2/15 | v41
+[08:15:26] Backtest v41 (20250801-20260224)...
+[08:16:39] =================================================================
+[08:16:39] PIPELINE INTELIGENTE v2 | 59 pares | 6.5 meses | meta +20%/mes
+[08:16:39] =================================================================
+[08:16:39] Partindo da v41
+[08:16:39] 
+=================================================================
+[08:16:39] ITER 1/15 | v41
+[08:16:39] Backtest v41 (20250801-20260224)...
+[08:18:13] Concluido 167s | rc=1
+[08:18:13] STDERR: = obj._drop_axis(labels, axis, level=level, errors=errors)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\generic.py", line 4891, in _drop_axis
+    new_mgr = self._mgr.reindex_indexer(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 699, in reindex_indexer
+    new_blocks = self._slice_take_blocks_ax0(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 862, in _slice_take_blocks_ax0
+    nb = blk.take_nd(taker, axis=0, new_mgr_locs=mgr_locs)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\blocks.py", line 1373, in take_nd
+    new_values = algos.take_nd(
+                 ^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\array_algos\take.py", line 117, in take_nd
+    return _take_nd_ndarray(arr, indexer, axis, fill_value, allow_fill)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\array_algos\take.py", line 157, in _take_nd_ndarray
+    out = np.empty(out_shape, dtype=dtype)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.48 GiB for an array with shape (1772, 111757) and data type float64
+
+[08:18:13] Backtest falhou - gerando correcao basica
+[08:18:13]   DIAGNOSTICO v41:
+[08:18:13]     0.0 trades/dia | WR 0% | PF 0
+[08:18:13]     Stops: 100% | Lucro mensal: -1.0%
+[08:18:13]     Avg winner: 0.000 USDT | Shorts: 0 | Longs: 0
+[08:18:13]   v42 criada com 5 decisoes:
+[08:18:13]     VOLUME BAIXO: afrouxando filtros de entrada
+[08:18:13]       ADX 20->16
+[08:18:13]       rsi_fast 42->48
+[08:18:13]       vol_spike 1.5->1.1
+[08:18:13]       2 vermelhos -> 1 vermelho (mais entradas)
+[08:18:13] 
+=================================================================
+[08:18:13] ITER 3/15 | v42
+[08:18:13] Backtest v42 (20250801-20260224)...
+[08:19:37] Concluido 177s | rc=1
+[08:19:37] STDERR: = obj._drop_axis(labels, axis, level=level, errors=errors)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\generic.py", line 4891, in _drop_axis
+    new_mgr = self._mgr.reindex_indexer(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 699, in reindex_indexer
+    new_blocks = self._slice_take_blocks_ax0(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 862, in _slice_take_blocks_ax0
+    nb = blk.take_nd(taker, axis=0, new_mgr_locs=mgr_locs)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\blocks.py", line 1373, in take_nd
+    new_values = algos.take_nd(
+                 ^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\array_algos\take.py", line 117, in take_nd
+    return _take_nd_ndarray(arr, indexer, axis, fill_value, allow_fill)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\array_algos\take.py", line 157, in _take_nd_ndarray
+    out = np.empty(out_shape, dtype=dtype)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.69 GiB for an array with shape (2033, 111757) and data type float64
+
+[08:19:37] Backtest falhou - gerando correcao basica
+[08:19:37]   DIAGNOSTICO v41:
+[08:19:37]     0.0 trades/dia | WR 0% | PF 0
+[08:19:37]     Stops: 100% | Lucro mensal: -1.0%
+[08:19:37]     Avg winner: 0.000 USDT | Shorts: 0 | Longs: 0
+[08:19:37]   v42 criada com 5 decisoes:
+[08:19:37]     VOLUME BAIXO: afrouxando filtros de entrada
+[08:19:37]       ADX 20->16
+[08:19:37]       rsi_fast 42->48
+[08:19:37]       vol_spike 1.5->1.1
+[08:19:37]       2 vermelhos -> 1 vermelho (mais entradas)
+[08:19:37] 
+=================================================================
+[08:19:37] ITER 2/15 | v42
+[08:19:37] Backtest v42 (20250801-20260224)...
+[08:20:52] Concluido 159s | rc=1
+[08:20:52] STDERR: k.use_strategy_to_populate_indicators(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\freqtrade\freqai\data_kitchen.py", line 853, in use_strategy_to_populate_indicators
+    dataframe = self.populate_features(
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\freqtrade\freqai\data_kitchen.py", line 773, in populate_features
+    dataframe.copy(), informative_df, self.config["timeframe"], tf, f"{pair}_{tf}"
+    ^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\generic.py", line 6833, in copy
+    data = self._mgr.copy(deep=deep)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 623, in copy
+    res._consolidate_inplace()
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 1807, in _consolidate_inplace
+    self.blocks = _consolidate(self.blocks)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 2288, in _consolidate
+    merged_blocks, _ = _merge_blocks(
+                       ^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 2320, in _merge_blocks
+    new_values = new_values[argsort]
+                 ~~~~~~~~~~^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.26 GiB for an array with shape (1511, 111757) and data type float64
+
+[08:20:52] Backtest falhou - gerando correcao basica
+[08:20:52]   DIAGNOSTICO v42:
+[08:20:52]     0.0 trades/dia | WR 0% | PF 0
+[08:20:52]     Stops: 100% | Lucro mensal: -1.0%
+[08:20:52]     Avg winner: 0.000 USDT | Shorts: 0 | Longs: 0
+[08:20:52]   v43 criada com 4 decisoes:
+[08:20:52]     VOLUME BAIXO: afrouxando filtros de entrada
+[08:20:52]       ADX 18->14
+[08:20:52]       rsi_fast 48->54
+[08:20:52]       2 vermelhos -> 1 vermelho (mais entradas)
+[08:20:52] 
+=================================================================
+[08:20:52] ITER 4/15 | v43
+[08:20:52] Backtest v43 (20250801-20260224)...
+[08:22:34] Concluido 177s | rc=1
+[08:22:34] STDERR: = obj._drop_axis(labels, axis, level=level, errors=errors)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\generic.py", line 4891, in _drop_axis
+    new_mgr = self._mgr.reindex_indexer(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 699, in reindex_indexer
+    new_blocks = self._slice_take_blocks_ax0(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 862, in _slice_take_blocks_ax0
+    nb = blk.take_nd(taker, axis=0, new_mgr_locs=mgr_locs)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\internals\blocks.py", line 1373, in take_nd
+    new_values = algos.take_nd(
+                 ^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\array_algos\take.py", line 117, in take_nd
+    return _take_nd_ndarray(arr, indexer, axis, fill_value, allow_fill)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\freqtrade-bot\.venv\Lib\site-packages\pandas\core\array_algos\take.py", line 157, in _take_nd_ndarray
+    out = np.empty(out_shape, dtype=dtype)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.48 GiB for an array with shape (1772, 111757) and data type float64
+
+[08:22:34] Backtest falhou - gerando correcao basica
+[08:22:34]   DIAGNOSTICO v42:
+[08:22:34]     0.0 trades/dia | WR 0% | PF 0
+[08:22:34]     Stops: 100% | Lucro mensal: -1.0%
+[08:22:34]     Avg winner: 0.000 USDT | Shorts: 0 | Longs: 0
+[08:22:34]   v43 criada com 4 decisoes:
+[08:22:34]     VOLUME BAIXO: afrouxando filtros de entrada
+[08:22:34]       ADX 18->14
+[08:22:34]       rsi_fast 48->54
+[08:22:34]       2 vermelhos -> 1 vermelho (mais entradas)
+[08:22:34] 
+=================================================================
+[08:22:34] ITER 3/15 | v43
+[08:22:34] Backtest v43 (20250801-20260224)...

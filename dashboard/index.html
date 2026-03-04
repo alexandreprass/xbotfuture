@@ -1,0 +1,782 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HFTBrain - Dashboard de Producao</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0a0e17;
+            color: #e0e0e0;
+            min-height: 100vh;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #1a1f2e 0%, #0d1117 100%);
+            border-bottom: 1px solid #30363d;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .header h1 {
+            font-size: 22px;
+            background: linear-gradient(90deg, #58a6ff, #3fb950);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .header-stats {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        .header-stat {
+            text-align: center;
+        }
+        .header-stat .label { font-size: 11px; color: #8b949e; text-transform: uppercase; }
+        .header-stat .value { font-size: 20px; font-weight: bold; }
+        .header-stat .value.positive { color: #3fb950; }
+        .header-stat .value.negative { color: #f85149; }
+        .header-stat .value.neutral { color: #58a6ff; }
+        .status-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
+        .status-dot.online { background: #3fb950; box-shadow: 0 0 6px #3fb950; }
+        .status-dot.offline { background: #f85149; }
+        .last-update { font-size: 11px; color: #8b949e; }
+
+        /* Tabs */
+        .tabs {
+            display: flex;
+            background: #161b22;
+            border-bottom: 1px solid #30363d;
+            padding: 0 20px;
+            overflow-x: auto;
+        }
+        .tab {
+            padding: 12px 20px;
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            white-space: nowrap;
+            font-size: 13px;
+            color: #8b949e;
+            transition: all 0.2s;
+        }
+        .tab:hover { color: #e0e0e0; background: rgba(255,255,255,0.03); }
+        .tab.active { color: #58a6ff; border-bottom-color: #58a6ff; }
+        .tab .tab-profit { font-size: 11px; margin-left: 6px; }
+        .tab .tab-profit.positive { color: #3fb950; }
+        .tab .tab-profit.negative { color: #f85149; }
+        .tab .tab-status { font-size: 9px; margin-left: 4px; }
+
+        /* Main Content */
+        .content { padding: 20px; }
+
+        /* Control Panel */
+        .control-panel {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 12px 14px;
+            margin-bottom: 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .control-note {
+            color: #8b949e;
+            font-size: 12px;
+        }
+        .control-message {
+            font-size: 12px;
+            color: #58a6ff;
+        }
+        .control-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #8b949e;
+            font-size: 12px;
+        }
+        .control-option input {
+            accent-color: #58a6ff;
+        }
+        .card-controls {
+            display: flex;
+            gap: 8px;
+            margin-top: 10px;
+            margin-bottom: 2px;
+        }
+        .ctrl-btn {
+            border: 1px solid #30363d;
+            background: #21262d;
+            color: #e0e0e0;
+            border-radius: 6px;
+            padding: 6px 10px;
+            font-size: 11px;
+            cursor: pointer;
+        }
+        .ctrl-btn:hover { background: #30363d; }
+        .ctrl-btn.start {
+            border-color: #2ea043;
+            color: #3fb950;
+        }
+        .ctrl-btn.stop {
+            border-color: #da3633;
+            color: #f85149;
+        }
+        .ctrl-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        /* Overview Grid */
+        .overview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .strat-card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 16px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .strat-card:hover { border-color: #58a6ff; transform: translateY(-2px); }
+        .strat-card.offline { opacity: 0.5; }
+        .strat-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .strat-card-name { font-weight: 600; font-size: 14px; }
+        .strat-card-type {
+            font-size: 10px;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+        .type-aggressive { background: rgba(248,81,73,0.15); color: #f85149; }
+        .type-safe { background: rgba(63,185,80,0.15); color: #3fb950; }
+        .type-conservative { background: rgba(88,166,255,0.15); color: #58a6ff; }
+        .strat-card-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+        .mini-stat { text-align: center; }
+        .mini-stat .mini-label { font-size: 10px; color: #8b949e; }
+        .mini-stat .mini-value { font-size: 16px; font-weight: 600; }
+        .strat-card-bar {
+            margin-top: 10px;
+            height: 4px;
+            background: #21262d;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        .strat-card-bar-fill { height: 100%; border-radius: 2px; transition: width 0.5s; }
+
+        /* Strategy Detail View */
+        .detail-view { display: none; }
+        .detail-view.active { display: block; }
+        .detail-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .detail-header h2 { font-size: 18px; }
+        .back-btn {
+            background: #21262d;
+            border: 1px solid #30363d;
+            color: #e0e0e0;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 13px;
+        }
+        .back-btn:hover { background: #30363d; }
+
+        /* Stats Row */
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        .stat-box {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 14px;
+            text-align: center;
+        }
+        .stat-box .stat-label { font-size: 11px; color: #8b949e; text-transform: uppercase; margin-bottom: 4px; }
+        .stat-box .stat-value { font-size: 22px; font-weight: 700; }
+
+        /* Tables */
+        .section-title {
+            font-size: 15px;
+            font-weight: 600;
+            margin: 20px 0 10px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #30363d;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+        th {
+            background: #161b22;
+            padding: 10px 12px;
+            text-align: left;
+            font-size: 11px;
+            color: #8b949e;
+            text-transform: uppercase;
+            border-bottom: 1px solid #30363d;
+            position: sticky;
+            top: 56px;
+        }
+        td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #21262d;
+        }
+        tr:hover td { background: rgba(255,255,255,0.02); }
+        .positive { color: #3fb950; }
+        .negative { color: #f85149; }
+        .pair-name { font-weight: 600; color: #58a6ff; }
+        .badge-short {
+            background: rgba(248,81,73,0.15);
+            color: #f85149;
+            padding: 1px 6px;
+            border-radius: 3px;
+            font-size: 10px;
+            font-weight: 600;
+        }
+        .badge-long {
+            background: rgba(63,185,80,0.15);
+            color: #3fb950;
+            padding: 1px 6px;
+            border-radius: 3px;
+            font-size: 10px;
+            font-weight: 600;
+        }
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            color: #8b949e;
+            font-size: 14px;
+        }
+
+        /* Refresh indicator */
+        .refreshing { animation: pulse 1s infinite; }
+        @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #0a0e17; }
+        ::-webkit-scrollbar-thumb { background: #30363d; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #484f58; }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <div class="header">
+        <div>
+            <h1>HFTBrain Dashboard</h1>
+            <span class="last-update" id="lastUpdate">Aguardando conexao...</span>
+        </div>
+        <div class="header-stats">
+            <div class="header-stat">
+                <div class="label">Lucro Total</div>
+                <div class="value neutral" id="totalProfit">$0.00</div>
+            </div>
+            <div class="header-stat">
+                <div class="label">Lucro %</div>
+                <div class="value neutral" id="totalProfitPct">0.00%</div>
+            </div>
+            <div class="header-stat">
+                <div class="label">Trades Abertos</div>
+                <div class="value neutral" id="totalOpenTrades">0</div>
+            </div>
+            <div class="header-stat">
+                <div class="label">Trades Fechados</div>
+                <div class="value neutral" id="totalClosedTrades">0</div>
+            </div>
+            <div class="header-stat">
+                <div class="label">Bots Online</div>
+                <div class="value neutral" id="botsOnline">0/10</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TABS -->
+    <div class="tabs">
+        <div class="tab active" onclick="showOverview()">Visao Geral</div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+        <div class="control-panel">
+            <div class="control-note">Controle manual: inicie e pare cada estrategia separadamente. As outras continuam rodando.</div>
+            <div class="control-message" id="controlMessage">Servidor local do dashboard ativo. Escolha a estrategia que deseja iniciar.</div>
+            <label class="control-option">
+                <input type="checkbox" id="cleanStartToggle">
+                Iniciar limpo (apagar DB/log da estrategia)
+            </label>
+        </div>
+
+        <!-- Overview -->
+        <div id="overviewView" class="detail-view active">
+            <div class="overview-grid" id="overviewGrid"></div>
+        </div>
+
+        <!-- Strategy Detail -->
+        <div id="detailView" class="detail-view">
+            <div class="detail-header">
+                <h2 id="detailTitle">Estrategia</h2>
+                <button class="back-btn" onclick="showOverview()">&larr; Voltar</button>
+            </div>
+            <div class="stats-row" id="detailStats"></div>
+            <div class="section-title">Posicoes Abertas (<span id="openCount">0</span>)</div>
+            <table id="openTradesTable">
+                <thead>
+                    <tr>
+                        <th>Par</th>
+                        <th>Tipo</th>
+                        <th>Entrada</th>
+                        <th>Atual</th>
+                        <th>Lucro %</th>
+                        <th>Lucro $</th>
+                        <th>Leverage</th>
+                        <th>Duracao</th>
+                        <th>Tag</th>
+                    </tr>
+                </thead>
+                <tbody id="openTradesBody"></tbody>
+            </table>
+            <div class="section-title">Trades Fechados (<span id="closedCount">0</span>)</div>
+            <table id="closedTradesTable">
+                <thead>
+                    <tr>
+                        <th>Par</th>
+                        <th>Tipo</th>
+                        <th>Entrada</th>
+                        <th>Saida</th>
+                        <th>Lucro %</th>
+                        <th>Lucro $</th>
+                        <th>Leverage</th>
+                        <th>Duracao</th>
+                        <th>Motivo</th>
+                    </tr>
+                </thead>
+                <tbody id="closedTradesBody"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+    // =============================================
+    // CONFIGURATION
+    // =============================================
+    const STRATEGIES = [
+        { id: 'prod_01', name: 'PROD_01_V3', port: 8081, type: 'aggressive', desc: 'Best Total +74.63%', backtest: { ret: 74.63, mo: 12.44, pf: 1.16, sharpe: 29.5 } },
+        { id: 'prod_02', name: 'PROD_02_V2', port: 8082, type: 'aggressive', desc: 'Best Risk-Adj +73.20%', backtest: { ret: 73.20, mo: 12.20, pf: 1.18, sharpe: 32.0 } },
+        { id: 'prod_03', name: 'PROD_03_T2', port: 8083, type: 'aggressive', desc: 'Wide TP +71.93%', backtest: { ret: 71.93, mo: 11.99, pf: 1.17, sharpe: 31.6 } },
+        { id: 'prod_04', name: 'PROD_04_V1', port: 8084, type: 'aggressive', desc: 'High Sharpe +68.56%', backtest: { ret: 68.56, mo: 11.43, pf: 1.19, sharpe: 33.9 } },
+        { id: 'prod_05', name: 'PROD_05_R1', port: 8085, type: 'aggressive', desc: 'Cleanest +66.54%', backtest: { ret: 66.54, mo: 11.09, pf: 1.18, sharpe: 33.1 } },
+        { id: 'prod_06', name: 'PROD_06_M3', port: 8086, type: 'safe', desc: 'Safest PF=1.25', backtest: { ret: 46.69, mo: 7.78, pf: 1.25, sharpe: 23.5 } },
+        { id: 'prod_07', name: 'PROD_07_S3', port: 8087, type: 'safe', desc: 'Highest WR=44%', backtest: { ret: 53.74, mo: 8.96, pf: 1.21, sharpe: 20.1 } },
+        { id: 'prod_08', name: 'PROD_08_U1', port: 8088, type: 'safe', desc: 'Tight SL PF=1.23', backtest: { ret: 48.97, mo: 8.16, pf: 1.23, sharpe: 21.8 } },
+        { id: 'prod_09', name: 'PROD_09_Q1', port: 8089, type: 'safe', desc: 'Wide TP PF=1.24', backtest: { ret: 44.40, mo: 7.40, pf: 1.24, sharpe: 22.3 } },
+        { id: 'prod_10', name: 'PROD_10_M1', port: 8090, type: 'conservative', desc: 'Conservative PF=1.25', backtest: { ret: 35.29, mo: 5.88, pf: 1.25, sharpe: 23.4 } },
+    ];
+
+    const API_USER = 'freqtrader';
+    const API_PASS = 'freqtrader';
+    const REFRESH_INTERVAL = 10000; // 10 seconds
+
+    // State
+    let strategyData = {};
+    let controlBusy = {};
+    let currentView = 'overview';
+    let currentStrategy = null;
+
+    // =============================================
+    // API HELPERS
+    // =============================================
+    const BASIC_AUTH = btoa(`${API_USER}:${API_PASS}`);
+
+    async function apiCall(port, endpoint) {
+        try {
+            const resp = await fetch(`http://127.0.0.1:${port}/api/v1/${endpoint}`, {
+                headers: { 'Authorization': `Basic ${BASIC_AUTH}` }
+            });
+            return resp.ok ? await resp.json() : null;
+        } catch (e) {
+            return null;
+        }
+    }
+
+    function setControlMessage(msg) {
+        const el = document.getElementById('controlMessage');
+        if (el) el.textContent = msg;
+    }
+
+    async function controlStrategy(action, stratId) {
+        const key = `${action}_${stratId}`;
+        if (controlBusy[key]) return;
+        const cleanToggle = document.getElementById('cleanStartToggle');
+        const cleanStart = action === 'start' && cleanToggle && cleanToggle.checked;
+
+        controlBusy[key] = true;
+        setControlMessage(`${action === 'start' ? 'Iniciando' : 'Parando'} ${stratId}...`);
+        updateUI();
+
+        try {
+            const url = cleanStart
+                ? `/api/control/${action}/${stratId}?clean=1`
+                : `/api/control/${action}/${stratId}`;
+            const resp = await fetch(url, { method: 'POST' });
+            const data = await resp.json();
+            setControlMessage(data.message || 'Comando enviado.');
+        } catch (e) {
+            setControlMessage('Falha ao enviar comando. Verifique se o servidor local do dashboard esta ativo.');
+        } finally {
+            controlBusy[key] = false;
+            await fetchAllData();
+        }
+    }
+
+    // =============================================
+    // DATA FETCHING
+    // =============================================
+    async function fetchStrategyData(strat) {
+        const [status, trades, profit, balance] = await Promise.all([
+            apiCall(strat.port, 'status'),
+            apiCall(strat.port, 'trades?limit=500'),
+            apiCall(strat.port, 'profit'),
+            apiCall(strat.port, 'balance'),
+        ]);
+
+        const online = status !== null;
+        const openTrades = status || [];
+        const closedTrades = (trades && trades.trades) ? trades.trades.filter(t => !t.is_open) : [];
+
+        let totalProfit = 0;
+        let totalProfitPct = 0;
+        let closedProfit = 0;
+        let openProfit = 0;
+        let tradeCount = closedTrades.length;
+        let wins = 0;
+
+        if (profit) {
+            totalProfit = profit.profit_all_coin || 0;
+            totalProfitPct = profit.profit_all_percent_mean || 0;
+            closedProfit = profit.profit_closed_coin || 0;
+            tradeCount = profit.trade_count || closedTrades.length;
+            wins = profit.winning_trades || 0;
+        }
+
+        openTrades.forEach(t => {
+            openProfit += (t.profit_abs || 0);
+        });
+
+        strategyData[strat.id] = {
+            online,
+            openTrades,
+            closedTrades,
+            totalProfit,
+            totalProfitPct,
+            closedProfit,
+            openProfit,
+            tradeCount,
+            wins,
+            balance: balance ? (balance.total || 10000) : 10000,
+            winRate: tradeCount > 0 ? (wins / tradeCount * 100) : 0,
+        };
+    }
+
+    async function fetchAllData() {
+        const promises = STRATEGIES.map(s => fetchStrategyData(s));
+        await Promise.allSettled(promises);
+        updateUI();
+        document.getElementById('lastUpdate').textContent =
+            `Atualizado: ${new Date().toLocaleTimeString('pt-BR')} | Refresh: ${REFRESH_INTERVAL/1000}s`;
+    }
+
+    // =============================================
+    // UI RENDERING
+    // =============================================
+    function formatProfit(val) {
+        const cls = val >= 0 ? 'positive' : 'negative';
+        const sign = val >= 0 ? '+' : '';
+        return `<span class="${cls}">${sign}${val.toFixed(2)}</span>`;
+    }
+
+    function formatPct(val) {
+        const cls = val >= 0 ? 'positive' : 'negative';
+        const sign = val >= 0 ? '+' : '';
+        return `<span class="${cls}">${sign}${val.toFixed(2)}%</span>`;
+    }
+
+    function formatDuration(openDate) {
+        if (!openDate) return '-';
+        const start = new Date(openDate);
+        const now = new Date();
+        const mins = Math.floor((now - start) / 60000);
+        if (mins < 60) return `${mins}m`;
+        const hours = Math.floor(mins / 60);
+        if (hours < 24) return `${hours}h ${mins % 60}m`;
+        const days = Math.floor(hours / 24);
+        return `${days}d ${hours % 24}h`;
+    }
+
+    function formatDurationClosed(openDate, closeDate) {
+        if (!openDate || !closeDate) return '-';
+        const start = new Date(openDate);
+        const end = new Date(closeDate);
+        const mins = Math.floor((end - start) / 60000);
+        if (mins < 60) return `${mins}m`;
+        const hours = Math.floor(mins / 60);
+        if (hours < 24) return `${hours}h ${mins % 60}m`;
+        const days = Math.floor(hours / 24);
+        return `${days}d ${hours % 24}h`;
+    }
+
+    function updateUI() {
+        if (currentView === 'overview') renderOverview();
+        else if (currentView === 'detail') renderDetail();
+        updateHeader();
+    }
+
+    function updateHeader() {
+        let totalProfit = 0;
+        let totalOpen = 0;
+        let totalClosed = 0;
+        let onlineCount = 0;
+        let totalBalance = 0;
+        let totalStarting = 0;
+
+        STRATEGIES.forEach(s => {
+            const d = strategyData[s.id];
+            if (!d) return;
+            if (d.online) onlineCount++;
+            totalProfit += d.totalProfit;
+            totalOpen += d.openTrades.length;
+            totalClosed += d.tradeCount;
+            totalBalance += d.balance;
+            totalStarting += 10000;
+        });
+
+        const pct = totalStarting > 0 ? ((totalBalance - totalStarting) / totalStarting * 100) : 0;
+
+        const profitEl = document.getElementById('totalProfit');
+        profitEl.textContent = `$${totalProfit.toFixed(2)}`;
+        profitEl.className = `value ${totalProfit >= 0 ? 'positive' : 'negative'}`;
+
+        const pctEl = document.getElementById('totalProfitPct');
+        pctEl.textContent = `${pct >= 0 ? '+' : ''}${pct.toFixed(2)}%`;
+        pctEl.className = `value ${pct >= 0 ? 'positive' : 'negative'}`;
+
+        document.getElementById('totalOpenTrades').textContent = totalOpen;
+        document.getElementById('totalClosedTrades').textContent = totalClosed;
+        document.getElementById('botsOnline').textContent = `${onlineCount}/10`;
+        document.getElementById('botsOnline').className = `value ${onlineCount === 10 ? 'positive' : onlineCount > 0 ? 'neutral' : 'negative'}`;
+    }
+
+    function renderOverview() {
+        const grid = document.getElementById('overviewGrid');
+        grid.innerHTML = '';
+
+        STRATEGIES.forEach(s => {
+            const d = strategyData[s.id] || { online: false, openTrades: [], totalProfit: 0, tradeCount: 0, winRate: 0, balance: 10000 };
+            const card = document.createElement('div');
+            card.className = `strat-card ${d.online ? '' : 'offline'}`;
+            card.onclick = () => showDetail(s.id);
+
+            const typeCls = s.type === 'aggressive' ? 'type-aggressive' : s.type === 'safe' ? 'type-safe' : 'type-conservative';
+            const typeLabel = s.type === 'aggressive' ? 'AGRESSIVO' : s.type === 'safe' ? 'SEGURO' : 'CONSERVADOR';
+            const pctReturn = ((d.balance - 10000) / 10000 * 100);
+            const barWidth = Math.min(Math.max(pctReturn + 5, 0), 100);
+            const barColor = pctReturn >= 0 ? '#3fb950' : '#f85149';
+
+            card.innerHTML = `
+                <div class="strat-card-header">
+                    <div>
+                        <span class="status-dot ${d.online ? 'online' : 'offline'}"></span>
+                        <span class="strat-card-name">${s.name}</span>
+                    </div>
+                    <span class="strat-card-type ${typeCls}">${typeLabel}</span>
+                </div>
+                <div style="font-size:11px;color:#8b949e;margin-bottom:10px;">${s.desc} | Backtest: ${s.backtest.mo}%/mo PF=${s.backtest.pf}</div>
+                <div class="card-controls">
+                    <button class="ctrl-btn start" ${controlBusy[`start_${s.id}`] ? 'disabled' : ''} onclick="event.stopPropagation(); controlStrategy('start', '${s.id}')">Iniciar</button>
+                    <button class="ctrl-btn stop" ${controlBusy[`stop_${s.id}`] ? 'disabled' : ''} onclick="event.stopPropagation(); controlStrategy('stop', '${s.id}')">Parar</button>
+                </div>
+                <div class="strat-card-stats">
+                    <div class="mini-stat">
+                        <div class="mini-label">Lucro</div>
+                        <div class="mini-value ${d.totalProfit >= 0 ? 'positive' : 'negative'}">$${d.totalProfit.toFixed(0)}</div>
+                    </div>
+                    <div class="mini-stat">
+                        <div class="mini-label">Retorno</div>
+                        <div class="mini-value ${pctReturn >= 0 ? 'positive' : 'negative'}">${pctReturn >= 0 ? '+' : ''}${pctReturn.toFixed(1)}%</div>
+                    </div>
+                    <div class="mini-stat">
+                        <div class="mini-label">Abertos</div>
+                        <div class="mini-value">${d.openTrades.length}</div>
+                    </div>
+                </div>
+                <div style="display:flex;justify-content:space-between;margin-top:8px;font-size:11px;color:#8b949e;">
+                    <span>Trades: ${d.tradeCount}</span>
+                    <span>WR: ${d.winRate.toFixed(1)}%</span>
+                    <span>Saldo: $${d.balance.toFixed(0)}</span>
+                </div>
+                <div class="strat-card-bar">
+                    <div class="strat-card-bar-fill" style="width:${barWidth}%;background:${barColor}"></div>
+                </div>
+            `;
+            grid.appendChild(card);
+        });
+    }
+
+    function showOverview() {
+        currentView = 'overview';
+        currentStrategy = null;
+        document.getElementById('overviewView').classList.add('active');
+        document.getElementById('detailView').classList.remove('active');
+        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+        document.querySelector('.tab').classList.add('active');
+        renderOverview();
+    }
+
+    function showDetail(stratId) {
+        currentView = 'detail';
+        currentStrategy = stratId;
+        document.getElementById('overviewView').classList.remove('active');
+        document.getElementById('detailView').classList.add('active');
+        renderDetail();
+    }
+
+    function renderDetail() {
+        const strat = STRATEGIES.find(s => s.id === currentStrategy);
+        if (!strat) return;
+        const d = strategyData[strat.id] || { online: false, openTrades: [], closedTrades: [], totalProfit: 0, closedProfit: 0, openProfit: 0, tradeCount: 0, winRate: 0, balance: 10000, wins: 0 };
+
+        document.getElementById('detailTitle').innerHTML = `
+            <span class="status-dot ${d.online ? 'online' : 'offline'}"></span>
+            ${strat.name} <span style="font-size:13px;color:#8b949e;font-weight:normal">- ${strat.desc} (Port: ${strat.port})</span>
+        `;
+
+        const pctReturn = ((d.balance - 10000) / 10000 * 100);
+        const statsHtml = `
+            <div class="stat-box">
+                <div class="stat-label">Saldo</div>
+                <div class="stat-value" style="color:#58a6ff">$${d.balance.toFixed(2)}</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Lucro Total</div>
+                <div class="stat-value ${d.totalProfit >= 0 ? 'positive' : 'negative'}">${d.totalProfit >= 0 ? '+' : ''}$${d.totalProfit.toFixed(2)}</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Retorno %</div>
+                <div class="stat-value ${pctReturn >= 0 ? 'positive' : 'negative'}">${pctReturn >= 0 ? '+' : ''}${pctReturn.toFixed(2)}%</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Lucro Fechados</div>
+                <div class="stat-value ${d.closedProfit >= 0 ? 'positive' : 'negative'}">$${d.closedProfit.toFixed(2)}</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Lucro Abertos</div>
+                <div class="stat-value ${d.openProfit >= 0 ? 'positive' : 'negative'}">$${d.openProfit.toFixed(2)}</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Trades</div>
+                <div class="stat-value">${d.tradeCount}</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Win Rate</div>
+                <div class="stat-value">${d.winRate.toFixed(1)}%</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Backtest PF</div>
+                <div class="stat-value" style="color:#58a6ff">${strat.backtest.pf}</div>
+            </div>
+        `;
+        document.getElementById('detailStats').innerHTML = statsHtml;
+
+        // Open Trades
+        document.getElementById('openCount').textContent = d.openTrades.length;
+        const openBody = document.getElementById('openTradesBody');
+        if (d.openTrades.length === 0) {
+            openBody.innerHTML = '<tr><td colspan="9" class="empty-state">Nenhuma posicao aberta</td></tr>';
+        } else {
+            openBody.innerHTML = d.openTrades.map(t => {
+                const isShort = t.is_short;
+                const badge = isShort ? '<span class="badge-short">SHORT</span>' : '<span class="badge-long">LONG</span>';
+                const profitPct = t.profit_pct || 0;
+                const profitAbs = t.profit_abs || 0;
+                return `<tr>
+                    <td class="pair-name">${t.pair}</td>
+                    <td>${badge}</td>
+                    <td>$${(t.open_rate || 0).toFixed(4)}</td>
+                    <td>$${(t.current_rate || 0).toFixed(4)}</td>
+                    <td>${formatPct(profitPct)}</td>
+                    <td>${formatProfit(profitAbs)}</td>
+                    <td>${t.leverage || 1}x</td>
+                    <td>${formatDuration(t.open_date)}</td>
+                    <td style="font-size:11px;color:#8b949e">${t.enter_tag || '-'}</td>
+                </tr>`;
+            }).join('');
+        }
+
+        // Closed Trades (most recent first)
+        const closed = [...d.closedTrades].reverse();
+        document.getElementById('closedCount').textContent = closed.length;
+        const closedBody = document.getElementById('closedTradesBody');
+        if (closed.length === 0) {
+            closedBody.innerHTML = '<tr><td colspan="9" class="empty-state">Nenhum trade fechado ainda</td></tr>';
+        } else {
+            closedBody.innerHTML = closed.slice(0, 100).map(t => {
+                const isShort = t.is_short;
+                const badge = isShort ? '<span class="badge-short">SHORT</span>' : '<span class="badge-long">LONG</span>';
+                const profitPct = t.profit_pct || 0;
+                const profitAbs = t.profit_abs || 0;
+                return `<tr>
+                    <td class="pair-name">${t.pair}</td>
+                    <td>${badge}</td>
+                    <td>$${(t.open_rate || 0).toFixed(4)}</td>
+                    <td>$${(t.close_rate || 0).toFixed(4)}</td>
+                    <td>${formatPct(profitPct)}</td>
+                    <td>${formatProfit(profitAbs)}</td>
+                    <td>${t.leverage || 1}x</td>
+                    <td>${formatDurationClosed(t.open_date, t.close_date)}</td>
+                    <td style="font-size:11px;color:#8b949e">${t.exit_reason || t.sell_reason || '-'}</td>
+                </tr>`;
+            }).join('');
+        }
+    }
+
+    // =============================================
+    // INIT
+    // =============================================
+    STRATEGIES.forEach(s => {
+        strategyData[s.id] = { online: false, openTrades: [], closedTrades: [], totalProfit: 0, closedProfit: 0, openProfit: 0, tradeCount: 0, wins: 0, winRate: 0, balance: 10000 };
+    });
+
+    renderOverview();
+    fetchAllData();
+    setInterval(fetchAllData, REFRESH_INTERVAL);
+    </script>
+</body>
+</html>
+
+

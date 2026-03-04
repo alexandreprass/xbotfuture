@@ -1,0 +1,5803 @@
+{
+  "meta": {
+    "last_version": 220,
+    "timerange": "20250825-20260225",
+    "freqai_identifier": "modelo_12m_v3",
+    "nota": "AdaptiveHunter - 10 pares, modelo_12m_v3 cache reutilizado",
+    "status": "pronto_para_backtest"
+  },
+  "tasks": [
+    {
+      "version": 191,
+      "strategy": "AdaptiveHunter_v191",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.03,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 192,
+      "strategy": "AdaptiveHunter_v192",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 193,
+      "strategy": "AdaptiveHunter_v193",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.02,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 194,
+      "strategy": "AdaptiveHunter_v194",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.025,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 195,
+      "strategy": "AdaptiveHunter_v195",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 196,
+      "strategy": "AdaptiveHunter_v196",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 197,
+      "strategy": "AdaptiveHunter_v197",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.03,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 198,
+      "strategy": "AdaptiveHunter_v198",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.04,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 199,
+      "strategy": "AdaptiveHunter_v199",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.03,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 200,
+      "strategy": "AdaptiveHunter_v200",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.035,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 201,
+      "strategy": "AdaptiveHunter_v201",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.03,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 202,
+      "strategy": "AdaptiveHunter_v202",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.03,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 203,
+      "strategy": "AdaptiveHunter_v203",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 204,
+      "strategy": "AdaptiveHunter_v204",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.02,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 205,
+      "strategy": "AdaptiveHunter_v205",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.025,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 206,
+      "strategy": "AdaptiveHunter_v206",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.03,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T08:13:48.273664"
+    },
+    {
+      "version": 207,
+      "strategy": "AdaptiveHunter_v207",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.02,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T08:13:48.289436"
+    },
+    {
+      "version": 208,
+      "strategy": "AdaptiveHunter_v208",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.03,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T08:13:48.289436"
+    },
+    {
+      "version": 209,
+      "strategy": "AdaptiveHunter_v209",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T08:13:48.289436"
+    },
+    {
+      "version": 210,
+      "strategy": "AdaptiveHunter_v210",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T08:13:48.289436"
+    },
+    {
+      "version": 211,
+      "strategy": "AdaptiveHunter_v211",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T08:13:48.289436"
+    },
+    {
+      "version": 212,
+      "strategy": "AdaptiveHunter_v212",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.04,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T08:13:48.289436"
+    },
+    {
+      "version": 213,
+      "strategy": "AdaptiveHunter_v213",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.025,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T08:13:48.289436"
+    },
+    {
+      "version": 214,
+      "strategy": "AdaptiveHunter_v214",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.02,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T08:13:48.289436"
+    },
+    {
+      "version": 215,
+      "strategy": "AdaptiveHunter_v215",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T08:13:48.289436"
+    },
+    {
+      "version": 216,
+      "strategy": "AdaptiveHunter_v216",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.025,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T08:13:48.289436"
+    },
+    {
+      "version": 217,
+      "strategy": "AdaptiveHunter_v217",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T08:13:48.289436"
+    },
+    {
+      "version": 218,
+      "strategy": "AdaptiveHunter_v218",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T08:13:48.305137"
+    },
+    {
+      "version": 219,
+      "strategy": "AdaptiveHunter_v219",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.03,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T08:13:48.305137"
+    },
+    {
+      "version": 220,
+      "strategy": "AdaptiveHunter_v220",
+      "status": "pending",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.035,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T08:13:48.307143"
+    }
+  ],
+  "completed": [
+    {
+      "version": 1,
+      "strategy": "AdaptiveHunter_v1",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.03,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.070986022934783,
+        "trades_per_day": 365.61,
+        "win_rate": 0.3805389978148737
+      }
+    },
+    {
+      "version": 2,
+      "strategy": "AdaptiveHunter_v2",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.04,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.1643360465163,
+        "trades_per_day": 240.95,
+        "win_rate": 0.3811972752289439
+      }
+    },
+    {
+      "version": 3,
+      "strategy": "AdaptiveHunter_v3",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.035,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.070987135217393,
+        "trades_per_day": 343.44,
+        "win_rate": 1.7691832956181857
+      }
+    },
+    {
+      "version": 4,
+      "strategy": "AdaptiveHunter_v4",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.025,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.071002768331525,
+        "trades_per_day": 340.72,
+        "win_rate": 1.759367074474024
+      }
+    },
+    {
+      "version": 5,
+      "strategy": "AdaptiveHunter_v5",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.03,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -11.930407466233694,
+        "trades_per_day": 35.46,
+        "win_rate": 0.01532567049808429
+      }
+    },
+    {
+      "version": 6,
+      "strategy": "AdaptiveHunter_v6",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.070988161119562,
+        "trades_per_day": 459.79,
+        "win_rate": 0.03427814945273161
+      }
+    },
+    {
+      "version": 7,
+      "strategy": "AdaptiveHunter_v7",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.03,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.07103509413043,
+        "trades_per_day": 330.51,
+        "win_rate": 4.122473813164948
+      }
+    },
+    {
+      "version": 8,
+      "strategy": "AdaptiveHunter_v8",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.03,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -8.265196495369565,
+        "trades_per_day": 47.51,
+        "win_rate": 0.10295126973232671
+      }
+    },
+    {
+      "version": 9,
+      "strategy": "AdaptiveHunter_v9",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.07100105896739,
+        "trades_per_day": 363.03,
+        "win_rate": 0.38174795652564447
+      }
+    },
+    {
+      "version": 10,
+      "strategy": "AdaptiveHunter_v10",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.16432787138587,
+        "trades_per_day": 318.85,
+        "win_rate": 0.005113520147269381
+      }
+    },
+    {
+      "version": 11,
+      "strategy": "AdaptiveHunter_v11",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.164342844076085,
+        "trades_per_day": 312.5,
+        "win_rate": 0.0052173913043478265
+      }
+    },
+    {
+      "version": 12,
+      "strategy": "AdaptiveHunter_v12",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -10.192136678722825,
+        "trades_per_day": 32.61,
+        "win_rate": 0.6833333333333333
+      }
+    },
+    {
+      "version": 13,
+      "strategy": "AdaptiveHunter_v13",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.02,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.164338220896738,
+        "trades_per_day": 233.56,
+        "win_rate": 0.35369400814426993
+      }
+    },
+    {
+      "version": 14,
+      "strategy": "AdaptiveHunter_v14",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.20433413896739,
+        "trades_per_day": 231.67,
+        "win_rate": 0.049264550636920264
+      }
+    },
+    {
+      "version": 15,
+      "strategy": "AdaptiveHunter_v15",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.071010736527175,
+        "trades_per_day": 358.24,
+        "win_rate": 0.3762364221129923
+      }
+    },
+    {
+      "version": 16,
+      "strategy": "AdaptiveHunter_v16",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.164348058467393,
+        "trades_per_day": 260.65,
+        "win_rate": 0.008340457474092454
+      }
+    },
+    {
+      "version": 17,
+      "strategy": "AdaptiveHunter_v17",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.204336262494564,
+        "trades_per_day": 233.8,
+        "win_rate": 0.0023245542667193566
+      }
+    },
+    {
+      "version": 18,
+      "strategy": "AdaptiveHunter_v18",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.02,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -8.904797076603261,
+        "trades_per_day": 29.45,
+        "win_rate": 0.018453589223103892
+      }
+    },
+    {
+      "version": 19,
+      "strategy": "AdaptiveHunter_v19",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.025,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.164335582478262,
+        "trades_per_day": 295.14,
+        "win_rate": 0.1196943191234693
+      }
+    },
+    {
+      "version": 20,
+      "strategy": "AdaptiveHunter_v20",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.035,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -7.424062808380435,
+        "trades_per_day": 31.96,
+        "win_rate": 2.4315592586294845
+      }
+    },
+    {
+      "version": 21,
+      "strategy": "AdaptiveHunter_v21",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -12.943942799624999,
+        "trades_per_day": 48.52,
+        "win_rate": 0.01120197154699227
+      }
+    },
+    {
+      "version": 22,
+      "strategy": "AdaptiveHunter_v22",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.04,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.070992899961954,
+        "trades_per_day": 369.13,
+        "win_rate": 0.37985865724381623
+      }
+    },
+    {
+      "version": 23,
+      "strategy": "AdaptiveHunter_v23",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.04,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.070990008891304,
+        "trades_per_day": 417.33,
+        "win_rate": 0.02734766698355233
+      }
+    },
+    {
+      "version": 24,
+      "strategy": "AdaptiveHunter_v24",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.03,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.071012722559782,
+        "trades_per_day": 375.28,
+        "win_rate": 4.434339338469559
+      }
+    },
+    {
+      "version": 25,
+      "strategy": "AdaptiveHunter_v25",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.035,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.20433903845652,
+        "trades_per_day": 209.65,
+        "win_rate": 0.01296142679386147
+      }
+    },
+    {
+      "version": 26,
+      "strategy": "AdaptiveHunter_v26",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.164337282190214,
+        "trades_per_day": 353.78,
+        "win_rate": 0.004608578100036869
+      }
+    },
+    {
+      "version": 27,
+      "strategy": "AdaptiveHunter_v27",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.070994269494566,
+        "trades_per_day": 394.89,
+        "win_rate": 0.024773255893970465
+      }
+    },
+    {
+      "version": 28,
+      "strategy": "AdaptiveHunter_v28",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.025,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.07100105896739,
+        "trades_per_day": 363.03,
+        "win_rate": 0.38174795652564447
+      }
+    },
+    {
+      "version": 29,
+      "strategy": "AdaptiveHunter_v29",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.02,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -6.16518204360326,
+        "trades_per_day": 29.58,
+        "win_rate": 0.05512679162072767
+      }
+    },
+    {
+      "version": 30,
+      "strategy": "AdaptiveHunter_v30",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T01:02:46Z",
+      "result_summary": {
+        "profit_monthly": -16.164337301445652,
+        "trades_per_day": 292.95,
+        "win_rate": 0.001855184312561453
+      }
+    },
+    {
+      "version": 31,
+      "strategy": "AdaptiveHunter_v31",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:23.979066",
+      "result_summary": {
+        "profit_monthly": -16.07100618622826,
+        "trades_per_day": 345.54,
+        "win_rate": 1.8354828562441017
+      }
+    },
+    {
+      "version": 32,
+      "strategy": "AdaptiveHunter_v32",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:23.979066",
+      "result_summary": {
+        "profit_monthly": -16.204336469119568,
+        "trades_per_day": 282.28,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "version": 33,
+      "strategy": "AdaptiveHunter_v33",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:23.979066",
+      "result_summary": {
+        "profit_monthly": -6.75486468608152,
+        "trades_per_day": 32.26,
+        "win_rate": 0.7076663858466723
+      }
+    },
+    {
+      "version": 34,
+      "strategy": "AdaptiveHunter_v34",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:23.979066",
+      "result_summary": {
+        "profit_monthly": -16.164338081005432,
+        "trades_per_day": 276.67,
+        "win_rate": 0.011785966842146618
+      }
+    },
+    {
+      "version": 35,
+      "strategy": "AdaptiveHunter_v35",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.035,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:23.979066",
+      "result_summary": {
+        "profit_monthly": -16.204341579081525,
+        "trades_per_day": 242.51,
+        "win_rate": 0.002241097241209296
+      }
+    },
+    {
+      "version": 36,
+      "strategy": "AdaptiveHunter_v36",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.035,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:23.979066",
+      "result_summary": {
+        "profit_monthly": -16.07098477098913,
+        "trades_per_day": 367.51,
+        "win_rate": 0.3800538286356511
+      }
+    },
+    {
+      "version": 37,
+      "strategy": "AdaptiveHunter_v37",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.04,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:23.979066",
+      "result_summary": {
+        "profit_monthly": -11.412049492923913,
+        "trades_per_day": 48.26,
+        "win_rate": 0.06756756756756757
+      }
+    },
+    {
+      "version": 38,
+      "strategy": "AdaptiveHunter_v38",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:23.979066",
+      "result_summary": {
+        "profit_monthly": -16.16433640526087,
+        "trades_per_day": 233.97,
+        "win_rate": 0.3670150987224158
+      }
+    },
+    {
+      "version": 39,
+      "strategy": "AdaptiveHunter_v39",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:23.986268",
+      "result_summary": {
+        "profit_monthly": -16.204336806358697,
+        "trades_per_day": 259.93,
+        "win_rate": 0.004181650915781551
+      }
+    },
+    {
+      "version": 40,
+      "strategy": "AdaptiveHunter_v40",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:23.986268",
+      "result_summary": {
+        "profit_monthly": -16.07098412954348,
+        "trades_per_day": 329.68,
+        "win_rate": 4.098117437605091
+      }
+    },
+    {
+      "version": 41,
+      "strategy": "AdaptiveHunter_v41",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.03,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:23.986268",
+      "result_summary": {
+        "profit_monthly": -16.204350624293475,
+        "trades_per_day": 217.77,
+        "win_rate": 0.00499138985250443
+      }
+    },
+    {
+      "version": 42,
+      "strategy": "AdaptiveHunter_v42",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.04,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:23.986268",
+      "result_summary": {
+        "profit_monthly": -16.20433750118478,
+        "trades_per_day": 227.59,
+        "win_rate": 0.004775891300713995
+      }
+    },
+    {
+      "version": 43,
+      "strategy": "AdaptiveHunter_v43",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.025,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:23.986268",
+      "result_summary": {
+        "profit_monthly": -16.070998077635867,
+        "trades_per_day": 402.92,
+        "win_rate": 0.025628228819617734
+      }
+    },
+    {
+      "version": 44,
+      "strategy": "AdaptiveHunter_v44",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:23.986268",
+      "result_summary": {
+        "profit_monthly": -16.164328074929347,
+        "trades_per_day": 282.19,
+        "win_rate": 0.0019259287791537467
+      }
+    },
+    {
+      "version": 45,
+      "strategy": "AdaptiveHunter_v45",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:23.986268",
+      "result_summary": {
+        "profit_monthly": -16.070995077961957,
+        "trades_per_day": 408.45,
+        "win_rate": 0.0252814221465258
+      }
+    },
+    {
+      "version": 46,
+      "strategy": "AdaptiveHunter_v46",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:23.986268",
+      "result_summary": {
+        "profit_monthly": -9.98421252030978,
+        "trades_per_day": 32.27,
+        "win_rate": 0.5558362809499747
+      }
+    },
+    {
+      "version": 47,
+      "strategy": "AdaptiveHunter_v47",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.025,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:23.986268",
+      "result_summary": {
+        "profit_monthly": -8.37768821869565,
+        "trades_per_day": 47.34,
+        "win_rate": 0.10331764435770865
+      }
+    },
+    {
+      "version": 48,
+      "strategy": "AdaptiveHunter_v48",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.025,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:23.986268",
+      "result_summary": {
+        "profit_monthly": -16.16433540841304,
+        "trades_per_day": 293.54,
+        "win_rate": 0.00370294939919646
+      }
+    },
+    {
+      "version": 49,
+      "strategy": "AdaptiveHunter_v49",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.03,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:23.986268",
+      "result_summary": {
+        "profit_monthly": -16.16433044722826,
+        "trades_per_day": 281.83,
+        "win_rate": 0.45124961431656896
+      }
+    },
+    {
+      "version": 50,
+      "strategy": "AdaptiveHunter_v50",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:23.986268",
+      "result_summary": {
+        "profit_monthly": -16.070998216630436,
+        "trades_per_day": 369.1,
+        "win_rate": 0.3798922166269105
+      }
+    },
+    {
+      "version": 51,
+      "strategy": "AdaptiveHunter_v51",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.025,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:23.995167",
+      "result_summary": {
+        "profit_monthly": -16.20433420291304,
+        "trades_per_day": 203.97,
+        "win_rate": 0.01332267519317879
+      }
+    },
+    {
+      "version": 52,
+      "strategy": "AdaptiveHunter_v52",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.04,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:23.995167",
+      "result_summary": {
+        "profit_monthly": -16.070982088630434,
+        "trades_per_day": 346.46,
+        "win_rate": 1.8463324339587126
+      }
+    },
+    {
+      "version": 53,
+      "strategy": "AdaptiveHunter_v53",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:23.997172",
+      "result_summary": {
+        "profit_monthly": -16.204347319125,
+        "trades_per_day": 251.88,
+        "win_rate": 0.004315460135936994
+      }
+    },
+    {
+      "version": 54,
+      "strategy": "AdaptiveHunter_v54",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:23.997172",
+      "result_summary": {
+        "profit_monthly": -9.262089192717392,
+        "trades_per_day": 45.23,
+        "win_rate": 3.4246575342465753
+      }
+    },
+    {
+      "version": 55,
+      "strategy": "AdaptiveHunter_v55",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.04,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:23.997172",
+      "result_summary": {
+        "profit_monthly": -16.204342221032608,
+        "trades_per_day": 249.98,
+        "win_rate": 0.019566918862509785
+      }
+    },
+    {
+      "version": 56,
+      "strategy": "AdaptiveHunter_v56",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.035,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:23.999176",
+      "result_summary": {
+        "profit_monthly": -16.070988413576085,
+        "trades_per_day": 365.54,
+        "win_rate": 0.34493525030107497
+      }
+    },
+    {
+      "version": 57,
+      "strategy": "AdaptiveHunter_v57",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:23.999176",
+      "result_summary": {
+        "profit_monthly": -16.20433839596739,
+        "trades_per_day": 268.93,
+        "win_rate": 0.004041710451863229
+      }
+    },
+    {
+      "version": 58,
+      "strategy": "AdaptiveHunter_v58",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:23.999176",
+      "result_summary": {
+        "profit_monthly": -13.923893605646738,
+        "trades_per_day": 49.24,
+        "win_rate": 0.11036309458117206
+      }
+    },
+    {
+      "version": 59,
+      "strategy": "AdaptiveHunter_v59",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:23.999176",
+      "result_summary": {
+        "profit_monthly": -16.204342754625,
+        "trades_per_day": 212.06,
+        "win_rate": 0.012814269971039748
+      }
+    },
+    {
+      "version": 60,
+      "strategy": "AdaptiveHunter_v60",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:23.999176",
+      "result_summary": {
+        "profit_monthly": -9.593676477065216,
+        "trades_per_day": 29.76,
+        "win_rate": 0.730593607305936
+      }
+    },
+    {
+      "version": 61,
+      "strategy": "AdaptiveHunter_v61",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:23.999176",
+      "result_summary": {
+        "profit_monthly": -16.164333012766303,
+        "trades_per_day": 312.81,
+        "win_rate": 0.003474816269089772
+      }
+    },
+    {
+      "version": 62,
+      "strategy": "AdaptiveHunter_v62",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:23.999176",
+      "result_summary": {
+        "profit_monthly": -16.071024864652173,
+        "trades_per_day": 328.5,
+        "win_rate": 3.9871616703063992
+      }
+    },
+    {
+      "version": 63,
+      "strategy": "AdaptiveHunter_v63",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.035,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:24.005099",
+      "result_summary": {
+        "profit_monthly": -16.164330768211954,
+        "trades_per_day": 284.03,
+        "win_rate": 0.45157957176479596
+      }
+    },
+    {
+      "version": 64,
+      "strategy": "AdaptiveHunter_v64",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:24.005099",
+      "result_summary": {
+        "profit_monthly": -16.16435759882609,
+        "trades_per_day": 288.93,
+        "win_rate": 0.12226548539397701
+      }
+    },
+    {
+      "version": 65,
+      "strategy": "AdaptiveHunter_v65",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:24.007105",
+      "result_summary": {
+        "profit_monthly": -9.36140183572826,
+        "trades_per_day": 47.77,
+        "win_rate": 0.9215017064846417
+      }
+    },
+    {
+      "version": 66,
+      "strategy": "AdaptiveHunter_v66",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:24.007105",
+      "result_summary": {
+        "profit_monthly": -16.16434085333152,
+        "trades_per_day": 312.84,
+        "win_rate": 0.003474514436607484
+      }
+    },
+    {
+      "version": 67,
+      "strategy": "AdaptiveHunter_v67",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:24.007105",
+      "result_summary": {
+        "profit_monthly": -12.061134604288043,
+        "trades_per_day": 47.36,
+        "win_rate": 0.263912794033276
+      }
+    },
+    {
+      "version": 68,
+      "strategy": "AdaptiveHunter_v68",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.025,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:24.007105",
+      "result_summary": {
+        "profit_monthly": -16.070981833777168,
+        "trades_per_day": 363.2,
+        "win_rate": 0.3830672312918045
+      }
+    },
+    {
+      "version": 69,
+      "strategy": "AdaptiveHunter_v69",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.04,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:24.010830",
+      "result_summary": {
+        "profit_monthly": -16.164345148744562,
+        "trades_per_day": 257.12,
+        "win_rate": 0.08031958741096151
+      }
+    },
+    {
+      "version": 70,
+      "strategy": "AdaptiveHunter_v70",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.02,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:24.010830",
+      "result_summary": {
+        "profit_monthly": -16.07099659596195,
+        "trades_per_day": 394.76,
+        "win_rate": 0.024781441453844564
+      }
+    },
+    {
+      "version": 71,
+      "strategy": "AdaptiveHunter_v71",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.04,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:24.010830",
+      "result_summary": {
+        "profit_monthly": -16.07103241172283,
+        "trades_per_day": 345.7,
+        "win_rate": 1.773333962175164
+      }
+    },
+    {
+      "version": 72,
+      "strategy": "AdaptiveHunter_v72",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:24.010830",
+      "result_summary": {
+        "profit_monthly": -16.070981653402168,
+        "trades_per_day": 365.67,
+        "win_rate": 0.34481221110830373
+      }
+    },
+    {
+      "version": 73,
+      "strategy": "AdaptiveHunter_v73",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.04,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:24.010830",
+      "result_summary": {
+        "profit_monthly": -12.643683193124998,
+        "trades_per_day": 52.79,
+        "win_rate": 0.2573870071038814
+      }
+    },
+    {
+      "version": 74,
+      "strategy": "AdaptiveHunter_v74",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.035,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:24.010830",
+      "result_summary": {
+        "profit_monthly": -16.20433449515217,
+        "trades_per_day": 222.76,
+        "win_rate": 0.0048795959694537296
+      }
+    },
+    {
+      "version": 75,
+      "strategy": "AdaptiveHunter_v75",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.035,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:24.010830",
+      "result_summary": {
+        "profit_monthly": -11.136951056315214,
+        "trades_per_day": 29.24,
+        "win_rate": 0.07434944237918216
+      }
+    },
+    {
+      "version": 76,
+      "strategy": "AdaptiveHunter_v76",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T00:21:24.010830",
+      "result_summary": {
+        "profit_monthly": -16.1643357457663,
+        "trades_per_day": 348.4,
+        "win_rate": 0.0031198327769631547
+      }
+    },
+    {
+      "version": 77,
+      "strategy": "AdaptiveHunter_v77",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:24.010830",
+      "result_summary": {
+        "profit_monthly": -14.334922001070654,
+        "trades_per_day": 52.88,
+        "win_rate": 0.10278548668927946
+      }
+    },
+    {
+      "version": 78,
+      "strategy": "AdaptiveHunter_v78",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:24.010830",
+      "result_summary": {
+        "profit_monthly": -10.872038255608695,
+        "trades_per_day": 33.36,
+        "win_rate": 0.016291951775822745
+      }
+    },
+    {
+      "version": 79,
+      "strategy": "AdaptiveHunter_v79",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.025,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T00:21:24.010830",
+      "result_summary": {
+        "profit_monthly": -16.204353680282605,
+        "trades_per_day": 195.64,
+        "win_rate": 0.033336111342611885
+      }
+    },
+    {
+      "version": 80,
+      "strategy": "AdaptiveHunter_v80",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T00:21:24.010830",
+      "result_summary": {
+        "profit_monthly": -16.07098804578261,
+        "trades_per_day": 449.99,
+        "win_rate": 0.032609089481757024
+      }
+    },
+    {
+      "version": 81,
+      "strategy": "AdaptiveHunter_v81",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.490587",
+      "result_summary": {
+        "profit_monthly": -11.856839750510867,
+        "trades_per_day": 33.35,
+        "win_rate": 0.06517842594101353
+      }
+    },
+    {
+      "version": 82,
+      "strategy": "AdaptiveHunter_v82",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T03:15:10.490587",
+      "result_summary": {
+        "profit_monthly": -6.458908059260869,
+        "trades_per_day": 29.76,
+        "win_rate": 0.730593607305936
+      }
+    },
+    {
+      "version": 83,
+      "strategy": "AdaptiveHunter_v83",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.025,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.490587",
+      "result_summary": {
+        "profit_monthly": -10.808561310668477,
+        "trades_per_day": 29.45,
+        "win_rate": 0.018453589223103892
+      }
+    },
+    {
+      "version": 84,
+      "strategy": "AdaptiveHunter_v84",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -12.238157292048912,
+        "trades_per_day": 35.46,
+        "win_rate": 0.01532567049808429
+      }
+    },
+    {
+      "version": 85,
+      "strategy": "AdaptiveHunter_v85",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.02,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -16.164346579255437,
+        "trades_per_day": 233.49,
+        "win_rate": 0.3537927984544841
+      }
+    },
+    {
+      "version": 86,
+      "strategy": "AdaptiveHunter_v86",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.04,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -16.164334420809784,
+        "trades_per_day": 240.93,
+        "win_rate": 0.3812144726157178
+      }
+    },
+    {
+      "version": 87,
+      "strategy": "AdaptiveHunter_v87",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.03,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -16.164337010673908,
+        "trades_per_day": 348.4,
+        "win_rate": 0.0031198327769631547
+      }
+    },
+    {
+      "version": 88,
+      "strategy": "AdaptiveHunter_v88",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.035,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -16.204337281500003,
+        "trades_per_day": 199.39,
+        "win_rate": 0.03543392935019625
+      }
+    },
+    {
+      "version": 89,
+      "strategy": "AdaptiveHunter_v89",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -10.116979468206521,
+        "trades_per_day": 32.76,
+        "win_rate": 0.1327360212377634
+      }
+    },
+    {
+      "version": 90,
+      "strategy": "AdaptiveHunter_v90",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -12.706271352114129,
+        "trades_per_day": 49.68,
+        "win_rate": 0.8641435134543863
+      }
+    },
+    {
+      "version": 91,
+      "strategy": "AdaptiveHunter_v91",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -16.164336612358692,
+        "trades_per_day": 234.38,
+        "win_rate": 0.33159420289855074
+      }
+    },
+    {
+      "version": 92,
+      "strategy": "AdaptiveHunter_v92",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.03,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -6.369955078891303,
+        "trades_per_day": 29.07,
+        "win_rate": 0.7478033277248084
+      }
+    },
+    {
+      "version": 93,
+      "strategy": "AdaptiveHunter_v93",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.02,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -13.807741508690215,
+        "trades_per_day": 52.96,
+        "win_rate": 0.03078817733990148
+      }
+    },
+    {
+      "version": 94,
+      "strategy": "AdaptiveHunter_v94",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.02,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -11.52904070298913,
+        "trades_per_day": 34.2,
+        "win_rate": 0.01589319771137953
+      }
+    },
+    {
+      "version": 95,
+      "strategy": "AdaptiveHunter_v95",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.02,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -6.747281824777174,
+        "trades_per_day": 28.45,
+        "win_rate": 2.6366068016813142
+      }
+    },
+    {
+      "version": 96,
+      "strategy": "AdaptiveHunter_v96",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -16.164328295755432,
+        "trades_per_day": 234.01,
+        "win_rate": 0.36695543117263163
+      }
+    },
+    {
+      "version": 97,
+      "strategy": "AdaptiveHunter_v97",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.506262",
+      "result_summary": {
+        "profit_monthly": -12.901180965913042,
+        "trades_per_day": 51.52,
+        "win_rate": 0.8649789029535865
+      }
+    },
+    {
+      "version": 98,
+      "strategy": "AdaptiveHunter_v98",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.02,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -16.164331884,
+        "trades_per_day": 243.8,
+        "win_rate": 0.08024966562639323
+      }
+    },
+    {
+      "version": 99,
+      "strategy": "AdaptiveHunter_v99",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.03,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -12.251297498152171,
+        "trades_per_day": 46.65,
+        "win_rate": 0.9204240941395783
+      }
+    },
+    {
+      "version": 100,
+      "strategy": "AdaptiveHunter_v100",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.025,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -16.164335030315215,
+        "trades_per_day": 246.65,
+        "win_rate": 0.08372994888066279
+      }
+    },
+    {
+      "version": 101,
+      "strategy": "AdaptiveHunter_v101",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.04,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -16.20436427898913,
+        "trades_per_day": 226.28,
+        "win_rate": 0.004803535402055913
+      }
+    },
+    {
+      "version": 102,
+      "strategy": "AdaptiveHunter_v102",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.02,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -16.204351782961954,
+        "trades_per_day": 210.25,
+        "win_rate": 0.005169828878664117
+      }
+    },
+    {
+      "version": 103,
+      "strategy": "AdaptiveHunter_v103",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.03,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -16.164333971951088,
+        "trades_per_day": 303.3,
+        "win_rate": 0.0017918577981651377
+      }
+    },
+    {
+      "version": 104,
+      "strategy": "AdaptiveHunter_v104",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.03,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -6.810427905864131,
+        "trades_per_day": 29.12,
+        "win_rate": 2.631578947368421
+      }
+    },
+    {
+      "version": 105,
+      "strategy": "AdaptiveHunter_v105",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -16.164330093880434,
+        "trades_per_day": 260.33,
+        "win_rate": 0.008350556355817206
+      }
+    },
+    {
+      "version": 106,
+      "strategy": "AdaptiveHunter_v106",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.03,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -11.359301276543476,
+        "trades_per_day": 30.34,
+        "win_rate": 0.07165890361877462
+      }
+    },
+    {
+      "version": 107,
+      "strategy": "AdaptiveHunter_v107",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -16.20434346736956,
+        "trades_per_day": 282.3,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "version": 108,
+      "strategy": "AdaptiveHunter_v108",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -11.324853070076086,
+        "trades_per_day": 29.92,
+        "win_rate": 0.0726480203414457
+      }
+    },
+    {
+      "version": 109,
+      "strategy": "AdaptiveHunter_v109",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.025,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -13.457855240625,
+        "trades_per_day": 49.33,
+        "win_rate": 0.011018069634200088
+      }
+    },
+    {
+      "version": 110,
+      "strategy": "AdaptiveHunter_v110",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -16.204337184701085,
+        "trades_per_day": 199.28,
+        "win_rate": 0.035453256245227445
+      }
+    },
+    {
+      "version": 111,
+      "strategy": "AdaptiveHunter_v111",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T03:15:10.522201",
+      "result_summary": {
+        "profit_monthly": -16.07101011833152,
+        "trades_per_day": 339.51,
+        "win_rate": 1.8184728669761487
+      }
+    },
+    {
+      "version": 112,
+      "strategy": "AdaptiveHunter_v112",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -16.071000240211955,
+        "trades_per_day": 343.16,
+        "win_rate": 1.7563865000554315
+      }
+    },
+    {
+      "version": 113,
+      "strategy": "AdaptiveHunter_v113",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.03,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -7.024111689293476,
+        "trades_per_day": 35.46,
+        "win_rate": 0.06130268199233716
+      }
+    },
+    {
+      "version": 114,
+      "strategy": "AdaptiveHunter_v114",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.025,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -6.557680220070652,
+        "trades_per_day": 27.22,
+        "win_rate": 5.271565495207668
+      }
+    },
+    {
+      "version": 115,
+      "strategy": "AdaptiveHunter_v115",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.02,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -16.204362927586956,
+        "trades_per_day": 210.04,
+        "win_rate": 0.002587522964266308
+      }
+    },
+    {
+      "version": 116,
+      "strategy": "AdaptiveHunter_v116",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.035,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -16.070981894119566,
+        "trades_per_day": 459.78,
+        "win_rate": 0.03427936500431447
+      }
+    },
+    {
+      "version": 117,
+      "strategy": "AdaptiveHunter_v117",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.04,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -14.278020799124997,
+        "trades_per_day": 52.18,
+        "win_rate": 0.10414496979795876
+      }
+    },
+    {
+      "version": 118,
+      "strategy": "AdaptiveHunter_v118",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -16.204353100173915,
+        "trades_per_day": 198.68,
+        "win_rate": 0.032825450666083104
+      }
+    },
+    {
+      "version": 119,
+      "strategy": "AdaptiveHunter_v119",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -16.07099153145652,
+        "trades_per_day": 340.89,
+        "win_rate": 1.7601198922245427
+      }
+    },
+    {
+      "version": 120,
+      "strategy": "AdaptiveHunter_v120",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -13.613310391190216,
+        "trades_per_day": 50.82,
+        "win_rate": 0.010694043417816277
+      }
+    },
+    {
+      "version": 121,
+      "strategy": "AdaptiveHunter_v121",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -16.20433459159239,
+        "trades_per_day": 227.41,
+        "win_rate": 0.004779772004875368
+      }
+    },
+    {
+      "version": 122,
+      "strategy": "AdaptiveHunter_v122",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.025,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -11.639083229902173,
+        "trades_per_day": 34.2,
+        "win_rate": 0.01589319771137953
+      }
+    },
+    {
+      "version": 123,
+      "strategy": "AdaptiveHunter_v123",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.025,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -16.07100783500543,
+        "trades_per_day": 329.67,
+        "win_rate": 4.098320117377471
+      }
+    },
+    {
+      "version": 124,
+      "strategy": "AdaptiveHunter_v124",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.035,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -11.684361935347827,
+        "trades_per_day": 32.78,
+        "win_rate": 0.016578249336870025
+      }
+    },
+    {
+      "version": 125,
+      "strategy": "AdaptiveHunter_v125",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.04,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -12.838507290586955,
+        "trades_per_day": 51.52,
+        "win_rate": 0.8755274261603375
+      }
+    },
+    {
+      "version": 126,
+      "strategy": "AdaptiveHunter_v126",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T03:15:10.537853",
+      "result_summary": {
+        "profit_monthly": -6.641793159945651,
+        "trades_per_day": 30.63,
+        "win_rate": 0.7097232079488999
+      }
+    },
+    {
+      "version": 127,
+      "strategy": "AdaptiveHunter_v127",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.04,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.553805",
+      "result_summary": {
+        "profit_monthly": -16.20434057799456,
+        "trades_per_day": 212.4,
+        "win_rate": 0.012793613428176654
+      }
+    },
+    {
+      "version": 128,
+      "strategy": "AdaptiveHunter_v128",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.025,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.553805",
+      "result_summary": {
+        "profit_monthly": -16.16433410982065,
+        "trades_per_day": 246.45,
+        "win_rate": 0.08379826669900986
+      }
+    },
+    {
+      "version": 129,
+      "strategy": "AdaptiveHunter_v129",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.03,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T03:15:10.553805",
+      "result_summary": {
+        "profit_monthly": -16.20433963920652,
+        "trades_per_day": 217.57,
+        "win_rate": 0.004996003197442046
+      }
+    },
+    {
+      "version": 130,
+      "strategy": "AdaptiveHunter_v130",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T03:15:10.553805",
+      "result_summary": {
+        "profit_monthly": -11.429507138608693,
+        "trades_per_day": 48.52,
+        "win_rate": 0.01120197154699227
+      }
+    },
+    {
+      "version": 131,
+      "strategy": "AdaptiveHunter_v131",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.035,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T05:08:09.186690",
+      "result_summary": {
+        "profit_monthly": -16.070981808000003,
+        "trades_per_day": 367.47,
+        "win_rate": 0.3800931745914368
+      }
+    },
+    {
+      "version": 132,
+      "strategy": "AdaptiveHunter_v132",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.025,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.188694",
+      "result_summary": {
+        "profit_monthly": -11.828571324375,
+        "trades_per_day": 48.26,
+        "win_rate": 0.04504504504504504
+      }
+    },
+    {
+      "version": 133,
+      "strategy": "AdaptiveHunter_v133",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.03,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.188694",
+      "result_summary": {
+        "profit_monthly": -16.164335349782608,
+        "trades_per_day": 299.61,
+        "win_rate": 0.11971920404868582
+      }
+    },
+    {
+      "version": 134,
+      "strategy": "AdaptiveHunter_v134",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.02,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.190698",
+      "result_summary": {
+        "profit_monthly": -16.16435185888043,
+        "trades_per_day": 282.17,
+        "win_rate": 0.001926040061633282
+      }
+    },
+    {
+      "version": 135,
+      "strategy": "AdaptiveHunter_v135",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.035,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T05:08:09.190698",
+      "result_summary": {
+        "profit_monthly": -16.070991850304345,
+        "trades_per_day": 330.85,
+        "win_rate": 4.127995794799349
+      }
+    },
+    {
+      "version": 136,
+      "strategy": "AdaptiveHunter_v136",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.02,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T05:08:09.192702",
+      "result_summary": {
+        "profit_monthly": -9.16751909621739,
+        "trades_per_day": 44.66,
+        "win_rate": 3.455828668775858
+      }
+    },
+    {
+      "version": 137,
+      "strategy": "AdaptiveHunter_v137",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.025,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.192702",
+      "result_summary": {
+        "profit_monthly": -16.164329825331517,
+        "trades_per_day": 316.33,
+        "win_rate": 0.02061713971548347
+      }
+    },
+    {
+      "version": 138,
+      "strategy": "AdaptiveHunter_v138",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T05:08:09.194706",
+      "result_summary": {
+        "profit_monthly": -16.20434536932065,
+        "trades_per_day": 212.86,
+        "win_rate": 0.012766174743399888
+      }
+    },
+    {
+      "version": 139,
+      "strategy": "AdaptiveHunter_v139",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.04,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T05:08:09.194706",
+      "result_summary": {
+        "profit_monthly": -16.204339550755435,
+        "trades_per_day": 248.53,
+        "win_rate": 0.0021867961249972664
+      }
+    },
+    {
+      "version": 140,
+      "strategy": "AdaptiveHunter_v140",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.035,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T05:08:09.196710",
+      "result_summary": {
+        "profit_monthly": -16.20434817629348,
+        "trades_per_day": 199.02,
+        "win_rate": 0.032769873562904506
+      }
+    },
+    {
+      "version": 141,
+      "strategy": "AdaptiveHunter_v141",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.025,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.196710",
+      "result_summary": {
+        "profit_monthly": -9.26468801973913,
+        "trades_per_day": 30.8,
+        "win_rate": 0.017642907551164433
+      }
+    },
+    {
+      "version": 142,
+      "strategy": "AdaptiveHunter_v142",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.02,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.198712",
+      "result_summary": {
+        "profit_monthly": -16.164336913402174,
+        "trades_per_day": 243.91,
+        "win_rate": 0.0802156910804608
+      }
+    },
+    {
+      "version": 143,
+      "strategy": "AdaptiveHunter_v143",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.198712",
+      "result_summary": {
+        "profit_monthly": -8.63869464926087,
+        "trades_per_day": 30.34,
+        "win_rate": 0.017911517105498834
+      }
+    },
+    {
+      "version": 144,
+      "strategy": "AdaptiveHunter_v144",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.200715",
+      "result_summary": {
+        "profit_monthly": -16.164344600168477,
+        "trades_per_day": 325.52,
+        "win_rate": 0.025043826696719257
+      }
+    },
+    {
+      "version": 145,
+      "strategy": "AdaptiveHunter_v145",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T05:08:09.200715",
+      "result_summary": {
+        "profit_monthly": -16.071010579499998,
+        "trades_per_day": 330.92,
+        "win_rate": 4.138610609295451
+      }
+    },
+    {
+      "version": 146,
+      "strategy": "AdaptiveHunter_v146",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.02,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.202719",
+      "result_summary": {
+        "profit_monthly": -16.164355997527174,
+        "trades_per_day": 282.28,
+        "win_rate": 0.0019253354897090817
+      }
+    },
+    {
+      "version": 147,
+      "strategy": "AdaptiveHunter_v147",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.202719",
+      "result_summary": {
+        "profit_monthly": -16.16434487538587,
+        "trades_per_day": 243.84,
+        "win_rate": 0.08023893371372531
+      }
+    },
+    {
+      "version": 148,
+      "strategy": "AdaptiveHunter_v148",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.04,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.204722",
+      "result_summary": {
+        "profit_monthly": -16.164334577429347,
+        "trades_per_day": 240.82,
+        "win_rate": 0.37914691943127965
+      }
+    },
+    {
+      "version": 149,
+      "strategy": "AdaptiveHunter_v149",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.035,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T05:08:09.204722",
+      "result_summary": {
+        "profit_monthly": -16.204356982173913,
+        "trades_per_day": 199.3,
+        "win_rate": 0.035449389179755667
+      }
+    },
+    {
+      "version": 150,
+      "strategy": "AdaptiveHunter_v150",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T05:08:09.206725",
+      "result_summary": {
+        "profit_monthly": -5.917789386423913,
+        "trades_per_day": 30.8,
+        "win_rate": 0.07057163020465773
+      }
+    },
+    {
+      "version": 151,
+      "strategy": "AdaptiveHunter_v151",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.025,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.206725",
+      "result_summary": {
+        "profit_monthly": -16.16433478736413,
+        "trades_per_day": 234.61,
+        "win_rate": 0.33821349147516677
+      }
+    },
+    {
+      "version": 152,
+      "strategy": "AdaptiveHunter_v152",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.025,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T05:08:09.208468",
+      "result_summary": {
+        "profit_monthly": -8.449358807967391,
+        "trades_per_day": 47.66,
+        "win_rate": 0.10262257696693272
+      }
+    },
+    {
+      "version": 153,
+      "strategy": "AdaptiveHunter_v153",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.025,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T05:08:09.208468",
+      "result_summary": {
+        "profit_monthly": -6.557680220070652,
+        "trades_per_day": 27.22,
+        "win_rate": 5.271565495207668
+      }
+    },
+    {
+      "version": 154,
+      "strategy": "AdaptiveHunter_v154",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.025,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T05:08:09.208468",
+      "result_summary": {
+        "profit_monthly": -16.070997092494565,
+        "trades_per_day": 361.3,
+        "win_rate": 0.3489771359807461
+      }
+    },
+    {
+      "version": 155,
+      "strategy": "AdaptiveHunter_v155",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T05:08:09.208468",
+      "result_summary": {
+        "profit_monthly": -6.778094104875,
+        "trades_per_day": 32.43,
+        "win_rate": 0.050276520864756154
+      }
+    },
+    {
+      "version": 156,
+      "strategy": "AdaptiveHunter_v156",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.02,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.208468",
+      "result_summary": {
+        "profit_monthly": -16.164347524597826,
+        "trades_per_day": 233.98,
+        "win_rate": 0.332148746893364
+      }
+    },
+    {
+      "version": 157,
+      "strategy": "AdaptiveHunter_v157",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T05:08:09.208468",
+      "result_summary": {
+        "profit_monthly": -10.49324404182065,
+        "trades_per_day": 30.53,
+        "win_rate": 0.0177999288002848
+      }
+    },
+    {
+      "version": 158,
+      "strategy": "AdaptiveHunter_v158",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T05:08:09.208468",
+      "result_summary": {
+        "profit_monthly": -8.291589333472825,
+        "trades_per_day": 50.08,
+        "win_rate": 0.1302365964836119
+      }
+    },
+    {
+      "version": 159,
+      "strategy": "AdaptiveHunter_v159",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.03,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T05:08:09.208468",
+      "result_summary": {
+        "profit_monthly": -16.204338986755435,
+        "trades_per_day": 282.29,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "version": 160,
+      "strategy": "AdaptiveHunter_v160",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T05:08:09.208468",
+      "result_summary": {
+        "profit_monthly": -16.16433807743478,
+        "trades_per_day": 243.83,
+        "win_rate": 0.08024251069900143
+      }
+    },
+    {
+      "version": 161,
+      "strategy": "AdaptiveHunter_v161",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T06:33:32.158975",
+      "result_summary": {
+        "profit_monthly": -16.164334668586957,
+        "trades_per_day": 250.99,
+        "win_rate": 0.07795076110257021
+      }
+    },
+    {
+      "version": 162,
+      "strategy": "AdaptiveHunter_v162",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.03,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T06:33:32.158975",
+      "result_summary": {
+        "profit_monthly": -16.070990107646736,
+        "trades_per_day": 409.47,
+        "win_rate": 0.02654526631538431
+      }
+    },
+    {
+      "version": 163,
+      "strategy": "AdaptiveHunter_v163",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.04,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T06:33:32.158975",
+      "result_summary": {
+        "profit_monthly": -16.070994813146736,
+        "trades_per_day": 418.42,
+        "win_rate": 0.02987400961163788
+      }
+    },
+    {
+      "version": 164,
+      "strategy": "AdaptiveHunter_v164",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.03,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T06:33:32.158975",
+      "result_summary": {
+        "profit_monthly": -16.16433764840217,
+        "trades_per_day": 303.28,
+        "win_rate": 0.0017919862375456955
+      }
+    },
+    {
+      "version": 165,
+      "strategy": "AdaptiveHunter_v165",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T06:33:32.158975",
+      "result_summary": {
+        "profit_monthly": -16.16434245166304,
+        "trades_per_day": 288.93,
+        "win_rate": 0.12226548539397701
+      }
+    },
+    {
+      "version": 166,
+      "strategy": "AdaptiveHunter_v166",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.035,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -16.164331026652174,
+        "trades_per_day": 238.71,
+        "win_rate": 0.3733806889329053
+      }
+    },
+    {
+      "version": 167,
+      "strategy": "AdaptiveHunter_v167",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -12.706271352114129,
+        "trades_per_day": 49.68,
+        "win_rate": 0.8641435134543863
+      }
+    },
+    {
+      "version": 168,
+      "strategy": "AdaptiveHunter_v168",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.02,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -16.164361421527175,
+        "trades_per_day": 288.93,
+        "win_rate": 0.12226548539397701
+      }
+    },
+    {
+      "version": 169,
+      "strategy": "AdaptiveHunter_v169",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -16.07099663411413,
+        "trades_per_day": 408.44,
+        "win_rate": 0.4776921746304206
+      }
+    },
+    {
+      "version": 170,
+      "strategy": "AdaptiveHunter_v170",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 18,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -16.20437055821739,
+        "trades_per_day": 233.24,
+        "win_rate": 0.00233007898967775
+      }
+    },
+    {
+      "version": 171,
+      "strategy": "AdaptiveHunter_v171",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.03,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -16.20433444804891,
+        "trades_per_day": 282.29,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "version": 172,
+      "strategy": "AdaptiveHunter_v172",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -12.943942799624999,
+        "trades_per_day": 48.52,
+        "win_rate": 0.01120197154699227
+      }
+    },
+    {
+      "version": 173,
+      "strategy": "AdaptiveHunter_v173",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.55,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.025,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -16.164331534630435,
+        "trades_per_day": 246.9,
+        "win_rate": 0.0836470096194061
+      }
+    },
+    {
+      "version": 174,
+      "strategy": "AdaptiveHunter_v174",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 2.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.006,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.02,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -16.164335921233693,
+        "trades_per_day": 260.42,
+        "win_rate": 0.008347768015526847
+      }
+    },
+    {
+      "version": 175,
+      "strategy": "AdaptiveHunter_v175",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.03,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -16.16433212765217,
+        "trades_per_day": 299.63,
+        "win_rate": 0.11971268954509177
+      }
+    },
+    {
+      "version": 176,
+      "strategy": "AdaptiveHunter_v176",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 3.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -12.167471020630433,
+        "trades_per_day": 50.89,
+        "win_rate": 0.04272134999465983
+      }
+    },
+    {
+      "version": 177,
+      "strategy": "AdaptiveHunter_v177",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.025,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -16.204336575554343,
+        "trades_per_day": 213.89,
+        "win_rate": 0.005081946385465634
+      }
+    },
+    {
+      "version": 178,
+      "strategy": "AdaptiveHunter_v178",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.04,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 5
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -12.546438731820652,
+        "trades_per_day": 52.08,
+        "win_rate": 0.26087863925701765
+      }
+    },
+    {
+      "version": 179,
+      "strategy": "AdaptiveHunter_v179",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 2.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -16.204347039244563,
+        "trades_per_day": 203.83,
+        "win_rate": 0.013331911262798635
+      }
+    },
+    {
+      "version": 180,
+      "strategy": "AdaptiveHunter_v180",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T06:33:32.164609",
+      "result_summary": {
+        "profit_monthly": -7.468203115010868,
+        "trades_per_day": 31.96,
+        "win_rate": 2.4315592586294845
+      }
+    },
+    {
+      "version": 181,
+      "strategy": "AdaptiveHunter_v181",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.035,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T06:33:32.180274",
+      "result_summary": {
+        "profit_monthly": -11.267400745891306,
+        "trades_per_day": 29.76,
+        "win_rate": 0.07304601899196494
+      }
+    },
+    {
+      "version": 182,
+      "strategy": "AdaptiveHunter_v182",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 4.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.03,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T06:33:32.180274",
+      "result_summary": {
+        "profit_monthly": -16.07098394388587,
+        "trades_per_day": 408.35,
+        "win_rate": 0.025287142153665967
+      }
+    },
+    {
+      "version": 183,
+      "strategy": "AdaptiveHunter_v183",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 20,
+        "VOL_SPIKE_TH": 2.5,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.035,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T06:33:32.180274",
+      "result_summary": {
+        "profit_monthly": -16.07098545873913,
+        "trades_per_day": 345.3,
+        "win_rate": 1.8336061445479728
+      }
+    },
+    {
+      "version": 184,
+      "strategy": "AdaptiveHunter_v184",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.0,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.8,
+        "ATR_SPIKE_TH": 1.3,
+        "stoploss": -0.02,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T06:33:32.180274",
+      "result_summary": {
+        "profit_monthly": -9.613103952407606,
+        "trades_per_day": 46.07,
+        "win_rate": 5.828220858895705
+      }
+    },
+    {
+      "version": 185,
+      "strategy": "AdaptiveHunter_v185",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.005,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T06:33:32.180274",
+      "result_summary": {
+        "profit_monthly": -16.204334788043475,
+        "trades_per_day": 259.72,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "version": 186,
+      "strategy": "AdaptiveHunter_v186",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 3,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 2.0,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 18,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.04,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T06:33:32.180274",
+      "result_summary": {
+        "profit_monthly": -16.204339924907607,
+        "trades_per_day": 296.45,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "version": 187,
+      "strategy": "AdaptiveHunter_v187",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 2,
+        "FREQAI_THRESHOLD": 0.52,
+        "ATR_TP_TREND": 3.0,
+        "ATR_TP_RANGE": 1.5,
+        "ATR_TP_VOLATILE": 5.0,
+        "TRAIL_ATR_MULT": 2.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 24,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T06:33:32.180274",
+      "result_summary": {
+        "profit_monthly": -16.070981082244565,
+        "trades_per_day": 327.05,
+        "win_rate": 3.9532719598524375
+      }
+    },
+    {
+      "version": 188,
+      "strategy": "AdaptiveHunter_v188",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 5,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.48,
+        "ATR_TP_TREND": 4.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.0,
+        "QUICK_TP": 0.003,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 2.0,
+        "stoploss": -0.025,
+        "MAX_HOLD": 36,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T06:33:32.180274",
+      "result_summary": {
+        "profit_monthly": -12.923199326510868,
+        "trades_per_day": 47.55,
+        "win_rate": 0.011429877700308606
+      }
+    },
+    {
+      "version": 189,
+      "strategy": "AdaptiveHunter_v189",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 3.5,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 8.0,
+        "TRAIL_ATR_MULT": 2.0,
+        "QUICK_TP": 0.008,
+        "ADX_TREND_TH": 25,
+        "VOL_SPIKE_TH": 2.0,
+        "ATR_SPIKE_TH": 1.5,
+        "stoploss": -0.02,
+        "MAX_HOLD": 48,
+        "LEVERAGE": 7
+      },
+      "created_at": "2026-02-27T06:33:32.180274",
+      "result_summary": {
+        "profit_monthly": -16.204348841429344,
+        "trades_per_day": 201.68,
+        "win_rate": 0.010778765831312315
+      }
+    },
+    {
+      "version": 190,
+      "strategy": "AdaptiveHunter_v190",
+      "status": "completed",
+      "params": {
+        "ENTRY_THRESHOLD": 4,
+        "ML_SCORE": 3,
+        "FREQAI_THRESHOLD": 0.5,
+        "ATR_TP_TREND": 5.0,
+        "ATR_TP_RANGE": 1.2,
+        "ATR_TP_VOLATILE": 6.0,
+        "TRAIL_ATR_MULT": 1.5,
+        "QUICK_TP": 0.004,
+        "ADX_TREND_TH": 22,
+        "VOL_SPIKE_TH": 1.5,
+        "ATR_SPIKE_TH": 1.8,
+        "stoploss": -0.02,
+        "MAX_HOLD": 72,
+        "LEVERAGE": 3
+      },
+      "created_at": "2026-02-27T06:33:32.180274",
+      "result_summary": {
+        "profit_monthly": -16.070997997336953,
+        "trades_per_day": 358.41,
+        "win_rate": 0.37605386061745616
+      }
+    }
+  ]
+}

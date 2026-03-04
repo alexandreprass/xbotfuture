@@ -1,0 +1,83 @@
+{
+  "version": 30,
+  "metrics": {
+    "trades": 33,
+    "long": 0,
+    "short": 33,
+    "profit_pct": 1.12,
+    "profit_abs": 11.17,
+    "long_abs": 0.0,
+    "short_abs": 11.17,
+    "winrate": 69.7,
+    "wins": 23,
+    "losses": 10,
+    "pf": 1.944,
+    "expectancy": 0.3385,
+    "drawdown": 0.57,
+    "stops": 10,
+    "trailing": 23,
+    "stop_ratio": 30.3,
+    "pairs": {
+      "AVAX/USDT:USDT": {
+        "profit": 5.2,
+        "trades": 11,
+        "wins": 7,
+        "losses": 4
+      },
+      "SOL/USDT:USDT": {
+        "profit": 3.05,
+        "trades": 7,
+        "wins": 6,
+        "losses": 1
+      },
+      "ADA/USDT:USDT": {
+        "profit": 2.31,
+        "trades": 2,
+        "wins": 2,
+        "losses": 0
+      },
+      "ETH/USDT:USDT": {
+        "profit": 0.62,
+        "trades": 13,
+        "wins": 8,
+        "losses": 5
+      },
+      "BTC/USDT:USDT": {
+        "profit": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "XRP/USDT:USDT": {
+        "profit": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "DOGE/USDT:USDT": {
+        "profit": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "LINK/USDT:USDT": {
+        "profit": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "DOT/USDT:USDT": {
+        "profit": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "BNB/USDT:USDT": {
+        "profit": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  }
+}
